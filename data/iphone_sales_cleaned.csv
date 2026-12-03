@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,iPhone_Model,Storage_Variant,Color,Price,Units_Sold,Revenue,Region,City,Customer_Age,Customer_Gender
+IPH-00001,2023-04-05,iPhone 13,256GB,Green,799,7,5593,East,Charlotte,51,Female
+IPH-00002,2023-05-21,iPhone 16,512GB,Blue,1049,6,6294,West,San Francisco,58,Female
+IPH-00003,2024-08-20,iPhone 13 Pro,256GB,Black,1099,8,8792,East,Charlotte,39,Female
+IPH-00004,2024-11-23,iPhone 15,128GB,Purple,799,7,5593,Central,Denver,25,Female
+IPH-00005,2025-04-12,iPhone 13,512GB,Blue,949,8,7592,West,Seattle,27,Female
+IPH-00006,2025-03-27,iPhone 13,128GB,Red,699,6,4194,West,Seattle,35,Female
+IPH-00007,2024-05-22,iPhone 16,256GB,White,899,3,2697,West,Los Angeles,24,Male
+IPH-00008,2025-07-01,iPhone 14,256GB,Purple,899,8,7192,East,Washington,48,Female
+IPH-00009,2025-09-11,iPhone 15 Pro,512GB,Green,1249,7,8743,Central,Austin,31,Male
+IPH-00010,2025-05-12,iPhone 13 Pro,128GB,Green,999,7,6993,North,Boston,55,Male
+IPH-00011,2023-02-10,iPhone 14,256GB,Blue,899,7,6293,East,Philadelphia,24,Female
+IPH-00012,2025-04-18,iPhone 15 Plus,256GB,Green,999,7,6993,East,Washington,45,Male
+IPH-00013,2024-01-16,iPhone 13,128GB,White,699,5,3495,West,Los Angeles,38,Female
+IPH-00014,2023-03-05,iPhone 14 Pro,512GB,White,1349,1,1349,South,Atlanta,59,Female
+IPH-00015,2025-12-27,iPhone 14 Pro,256GB,Blue,1199,6,7194,East,Charlotte,49,Female
+IPH-00016,2023-04-09,iPhone 15 Pro Max,128GB,Purple,1199,3,3597,North,New York,55,Female
+IPH-00017,2024-06-29,iPhone 15 Pro,256GB,Black,1099,2,2198,Central,Denver,51,Female
+IPH-00018,2024-02-01,iPhone 14 Plus,128GB,Black,899,6,5394,West,San Francisco,64,Female
+IPH-00019,2024-05-16,iPhone 14 Plus,512GB,White,1149,8,9192,East,Charlotte,30,Male
+IPH-00020,2023-10-26,iPhone 15 Pro,256GB,Black,1099,7,7693,East,Charlotte,21,Male
+IPH-00021,2025-06-05,iPhone 13 Pro,128GB,Blue,999,4,3996,West,Los Angeles,45,Female
+IPH-00022,2024-04-18,iPhone 15 Pro Max,512GB,Green,1449,4,5796,West,San Francisco,32,Male
+IPH-00023,2025-05-12,iPhone 13,128GB,White,699,6,4194,West,San Francisco,19,Male
+IPH-00024,2024-10-06,iPhone 14 Plus,128GB,White,899,6,5394,North,New York,56,Male
+IPH-00025,2023-11-20,iPhone 16,128GB,Blue,799,5,3995,West,San Francisco,19,Male
+IPH-00026,2024-06-17,iPhone 14 Pro,512GB,Blue,1349,1,1349,North,New York,50,Male
+IPH-00027,2025-11-11,iPhone 13 Pro,256GB,Red,1099,5,5495,Central,Denver,33,Male
+IPH-00028,2025-09-09,iPhone 14 Pro,128GB,Black,1099,3,3297,Central,Denver,44,Male
+IPH-00029,2023-09-25,iPhone 14 Plus,256GB,Red,999,1,999,North,New York,49,Male
+IPH-00030,2023-09-10,iPhone 15 Pro,128GB,Black,999,5,4995,Central,Kansas City,29,Male
+IPH-00031,2025-11-21,iPhone 15,512GB,Green,1049,3,3147,East,Charlotte,33,Male
+IPH-00032,2025-10-22,iPhone 14,256GB,Black,899,8,7192,South,Atlanta,26,Female
+IPH-00033,2023-04-10,iPhone 14,1TB,White,1299,4,5196,North,Boston,53,Male
+IPH-00034,2025-04-26,iPhone 15 Pro Max,256GB,Green,1299,4,5196,South,Dallas,34,Female
+IPH-00035,2023-01-06,iPhone 15 Pro Max,512GB,Black,1449,1,1449,South,Dallas,62,Female
+IPH-00036,2023-07-16,iPhone 13 Pro,512GB,Green,1249,8,9992,North,Boston,35,Male
+IPH-00037,2023-12-18,iPhone 13,128GB,Blue,699,2,1398,Central,Kansas City,64,Male
+IPH-00038,2023-05-25,iPhone 13 Pro,128GB,Purple,999,2,1998,South,Dallas,18,Female
+IPH-00039,2024-04-02,iPhone 14,256GB,Black,899,5,4495,West,San Francisco,27,Male
+IPH-00040,2023-05-16,iPhone 15 Pro,512GB,Red,1249,7,8743,North,Chicago,45,Female
+IPH-00041,2023-12-10,iPhone 16,256GB,Red,899,3,2697,East,Philadelphia,63,Female
+IPH-00042,2024-11-25,iPhone 16,128GB,Black,799,5,3995,East,Washington,58,Female
+IPH-00043,2023-07-18,iPhone 15 Pro,1TB,Blue,1499,4,5996,North,Chicago,62,Male
+IPH-00044,2023-04-30,iPhone 14 Pro,512GB,Purple,1349,7,9443,North,Chicago,31,Male
+IPH-00045,2025-10-19,iPhone 14 Pro,256GB,White,1199,2,2398,West,San Francisco,59,Male
+IPH-00046,2024-12-15,iPhone 14 Pro,256GB,Red,1199,8,9592,East,Washington,64,Female
+IPH-00047,2025-07-10,iPhone 15,128GB,Red,799,2,1598,Central,Kansas City,57,Female
+IPH-00048,2025-06-22,iPhone 13,256GB,White,799,3,2397,North,New York,33,Female
+IPH-00049,2024-09-24,iPhone 16,128GB,Green,799,8,6392,North,New York,25,Female
+IPH-00050,2023-02-28,iPhone 13,128GB,Green,699,2,1398,North,Boston,38,Male
+IPH-00051,2025-03-17,iPhone 15 Pro Max,128GB,Green,1199,4,4796,Central,Austin,60,Male
+IPH-00052,2023-10-01,iPhone 13,128GB,Green,699,8,5592,South,Dallas,48,Female
+IPH-00053,2025-09-06,iPhone 14,256GB,Black,899,1,899,Central,Austin,22,Male
+IPH-00054,2025-07-13,iPhone 13,512GB,Red,949,6,5694,North,Boston,56,Other
+IPH-00055,2024-11-06,iPhone 14 Plus,512GB,Purple,1149,7,8043,West,San Francisco,55,Female
+IPH-00056,2024-05-22,iPhone 15,256GB,Blue,899,8,7192,Central,Kansas City,55,Male
+IPH-00057,2023-06-30,iPhone 14,128GB,Blue,799,3,2397,East,Philadelphia,38,Female
+IPH-00058,2024-02-20,iPhone 14 Plus,256GB,Purple,999,6,5994,South,Miami,26,Female
+IPH-00059,2025-04-24,iPhone 15 Pro,512GB,Red,1249,8,9992,Central,Austin,33,Male
+IPH-00060,2024-08-06,iPhone 15 Pro Max,256GB,Green,1299,2,2598,Central,Austin,54,Female
+IPH-00061,2024-07-05,iPhone 13 Pro,128GB,Red,999,6,5994,East,Charlotte,59,Female
+IPH-00062,2023-04-03,iPhone 15 Plus,128GB,Red,899,5,4495,West,San Francisco,43,Female
+IPH-00063,2024-05-02,iPhone 16,512GB,Red,1049,8,8392,East,Philadelphia,55,Male
+IPH-00064,2023-04-15,iPhone 16,128GB,Green,799,6,4794,East,Washington,42,Female
+IPH-00065,2025-01-14,iPhone 13 Pro,256GB,Red,1099,5,5495,East,Philadelphia,43,Male
+IPH-00066,2025-10-17,iPhone 15 Pro,256GB,Black,1099,2,2198,East,Washington,58,Female
+IPH-00067,2025-10-07,iPhone 15 Pro,256GB,Purple,1099,1,1099,West,San Francisco,55,Male
+IPH-00068,2023-10-24,iPhone 14 Plus,512GB,Blue,1149,7,8043,West,San Francisco,56,Female
+IPH-00069,2024-08-31,iPhone 14 Plus,128GB,Black,899,2,1798,North,Boston,39,Female
+IPH-00070,2025-05-05,iPhone 15 Pro,256GB,Blue,1099,8,8792,Central,Austin,47,Female
+IPH-00071,2024-04-09,iPhone 15 Plus,256GB,Red,999,8,7992,Central,Kansas City,23,Male
+IPH-00072,2025-01-21,iPhone 15 Plus,128GB,Black,899,4,3596,East,Washington,44,Female
+IPH-00073,2023-12-12,iPhone 15 Pro,128GB,Green,999,7,6993,Central,Austin,39,Female
+IPH-00074,2025-12-28,iPhone 16,512GB,Red,1049,5,5245,North,Chicago,20,Female
+IPH-00075,2023-01-27,iPhone 15 Pro,128GB,Green,999,7,6993,West,Seattle,49,Male
+IPH-00076,2023-09-21,iPhone 13,512GB,Black,949,7,6643,North,New York,39,Male
+IPH-00077,2025-09-23,iPhone 15 Pro Max,512GB,Black,1449,2,2898,South,Miami,19,Female
+IPH-00078,2023-09-19,iPhone 13,256GB,Red,799,8,6392,Central,Kansas City,31,Female
+IPH-00079,2025-07-16,iPhone 15 Plus,512GB,Blue,1149,7,8043,North,Boston,51,Male
+IPH-00080,2024-07-06,iPhone 13,128GB,Purple,699,1,699,North,Boston,43,Male
+IPH-00081,2023-02-28,iPhone 13,128GB,Black,699,7,4893,Central,Kansas City,27,Female
+IPH-00082,2023-03-01,iPhone 15 Pro,1TB,Green,1499,6,8994,West,San Francisco,21,Female
+IPH-00083,2024-02-11,iPhone 14,256GB,Blue,899,8,7192,East,Washington,22,Female
+IPH-00084,2024-11-28,iPhone 16,256GB,Green,899,5,4495,West,Los Angeles,59,Female
+IPH-00085,2024-08-12,iPhone 14,128GB,Blue,799,8,6392,East,Philadelphia,51,Male
+IPH-00086,2024-03-18,iPhone 16,128GB,Blue,799,4,3196,East,Charlotte,61,Female
+IPH-00087,2024-11-04,iPhone 16,128GB,Blue,799,2,1598,North,New York,38,Male
+IPH-00088,2023-08-27,iPhone 15 Plus,256GB,Green,999,2,1998,East,Charlotte,63,Female
+IPH-00089,2023-06-12,iPhone 16,256GB,Blue,899,1,899,East,Philadelphia,28,Male
+IPH-00090,2024-12-16,iPhone 15,256GB,White,899,5,4495,West,San Francisco,47,Male
+IPH-00091,2024-07-30,iPhone 14 Plus,256GB,Purple,999,5,4995,East,Philadelphia,35,Male
+IPH-00092,2024-07-05,iPhone 15 Pro,512GB,Green,1249,2,2498,Central,Kansas City,53,Male
+IPH-00093,2023-02-15,iPhone 14,512GB,Red,1049,3,3147,South,Miami,23,Female
+IPH-00094,2024-01-02,iPhone 15 Pro Max,128GB,White,1199,1,1199,South,Miami,41,Female
+IPH-00095,2025-02-12,iPhone 13,128GB,Purple,699,6,4194,East,Charlotte,59,Female
+IPH-00096,2024-02-04,iPhone 13 Pro,256GB,Red,1099,6,6594,North,Chicago,42,Other
+IPH-00097,2023-06-07,iPhone 14 Pro,128GB,Red,1099,7,7693,West,Seattle,51,Female
+IPH-00098,2024-07-29,iPhone 15 Plus,128GB,Black,899,6,5394,South,Atlanta,40,Female
+IPH-00099,2023-08-08,iPhone 14 Pro,1TB,Green,1599,7,11193,Central,Austin,58,Other
+IPH-00100,2023-03-29,iPhone 13 Pro,256GB,Purple,1099,7,7693,South,Dallas,58,Female
+IPH-00101,2023-09-25,iPhone 14 Pro,128GB,Green,1099,4,4396,South,Dallas,61,Female
+IPH-00102,2024-10-04,iPhone 14,128GB,Blue,799,2,1598,East,Charlotte,52,Female
+IPH-00103,2024-09-01,iPhone 14,512GB,Purple,1049,2,2098,Central,Austin,49,Male
+IPH-00104,2024-08-14,iPhone 15 Pro,128GB,Blue,999,6,5994,South,Atlanta,60,Male
+IPH-00105,2024-02-10,iPhone 14 Plus,512GB,White,1149,4,4596,West,Seattle,42,Male
+IPH-00106,2024-06-30,iPhone 15,512GB,Green,1049,4,4196,South,Miami,58,Female
+IPH-00107,2024-03-05,iPhone 13,512GB,White,949,4,3796,West,San Francisco,26,Female
+IPH-00108,2024-05-06,iPhone 13 Pro,128GB,White,999,5,4995,Central,Kansas City,38,Male
+IPH-00109,2024-07-30,iPhone 15,128GB,Purple,799,1,799,North,Boston,48,Other
+IPH-00110,2025-09-17,iPhone 15 Plus,256GB,Purple,999,8,7992,West,San Francisco,42,Male
+IPH-00111,2024-07-09,iPhone 15 Plus,512GB,Green,1149,7,8043,North,New York,53,Female
+IPH-00112,2025-12-15,iPhone 15,256GB,White,899,4,3596,Central,Denver,25,Male
+IPH-00113,2023-11-23,iPhone 16,128GB,Red,799,6,4794,North,New York,19,Male
+IPH-00114,2025-12-07,iPhone 14 Pro,1TB,Blue,1599,7,11193,East,Washington,29,Male
+IPH-00115,2023-10-19,iPhone 15 Plus,256GB,White,999,1,999,East,Charlotte,62,Male
+IPH-00116,2023-04-30,iPhone 13,256GB,Purple,799,8,6392,North,Chicago,62,Male
+IPH-00117,2024-03-07,iPhone 15 Plus,512GB,Red,1149,7,8043,West,Seattle,56,Female
+IPH-00118,2023-01-05,iPhone 14,256GB,Green,899,2,1798,Central,Austin,63,Male
+IPH-00119,2024-10-31,iPhone 15,256GB,Blue,899,1,899,West,Seattle,50,Female
+IPH-00120,2023-11-24,iPhone 15 Pro Max,128GB,Green,1199,7,8393,Central,Kansas City,52,Female
+IPH-00121,2025-01-14,iPhone 13 Pro,512GB,Blue,1249,3,3747,Central,Denver,22,Female
+IPH-00122,2023-11-21,iPhone 15 Pro,512GB,Blue,1249,5,6245,Central,Austin,55,Female
+IPH-00123,2025-03-16,iPhone 13 Pro,1TB,Blue,1499,5,7495,Central,Kansas City,46,Female
+IPH-00124,2024-02-05,iPhone 16,256GB,Black,899,3,2697,North,New York,21,Female
+IPH-00125,2025-08-23,iPhone 15,256GB,Red,899,1,899,Central,Austin,34,Female
+IPH-00126,2023-11-08,iPhone 16,512GB,Red,1049,5,5245,East,Charlotte,34,Female
+IPH-00127,2025-12-14,iPhone 15,512GB,Green,1049,3,3147,South,Miami,53,Male
+IPH-00128,2023-12-20,iPhone 15 Plus,128GB,Black,899,7,6293,South,Dallas,26,Male
+IPH-00129,2024-10-03,iPhone 13,256GB,Red,799,3,2397,South,Atlanta,55,Female
+IPH-00130,2025-06-11,iPhone 14 Pro,1TB,Red,1599,5,7995,West,Los Angeles,50,Male
+IPH-00131,2024-04-13,iPhone 14 Pro,256GB,Purple,1199,2,2398,South,Dallas,49,Male
+IPH-00132,2025-11-17,iPhone 15,256GB,Black,899,2,1798,North,Boston,53,Female
+IPH-00133,2023-10-17,iPhone 13,128GB,Black,699,2,1398,Central,Austin,42,Female
+IPH-00134,2023-03-08,iPhone 13,128GB,Purple,699,6,4194,South,Atlanta,61,Female
+IPH-00135,2023-06-16,iPhone 16,256GB,Blue,899,3,2697,South,Miami,18,Female
+IPH-00136,2024-06-20,iPhone 15 Pro Max,128GB,White,1199,1,1199,East,Washington,19,Female
+IPH-00137,2023-09-09,iPhone 15,512GB,Red,1049,7,7343,East,Washington,33,Female
+IPH-00138,2023-12-29,iPhone 14 Pro,256GB,Red,1199,3,3597,South,Atlanta,29,Female
+IPH-00139,2024-10-23,iPhone 14 Pro,256GB,Black,1199,4,4796,North,New York,20,Female
+IPH-00140,2023-02-04,iPhone 16,128GB,Black,799,8,6392,North,Boston,25,Male
+IPH-00141,2025-01-23,iPhone 14 Pro,256GB,White,1199,2,2398,South,Miami,58,Female
+IPH-00142,2025-04-27,iPhone 15 Pro Max,256GB,Red,1299,4,5196,North,Boston,65,Female
+IPH-00143,2025-09-23,iPhone 14,256GB,Purple,899,8,7192,Central,Austin,65,Female
+IPH-00144,2024-10-20,iPhone 15 Pro Max,128GB,White,1199,5,5995,West,Los Angeles,32,Female
+IPH-00145,2025-03-17,iPhone 15 Plus,128GB,Purple,899,3,2697,Central,Denver,34,Female
+IPH-00146,2025-03-20,iPhone 13 Pro,256GB,White,1099,7,7693,West,Los Angeles,57,Male
+IPH-00147,2025-01-04,iPhone 13 Pro,128GB,Purple,999,5,4995,West,Los Angeles,51,Female
+IPH-00148,2023-01-19,iPhone 15,1TB,Red,1299,3,3897,North,Boston,44,Male
+IPH-00149,2024-03-30,iPhone 14 Plus,512GB,White,1149,2,2298,North,Boston,43,Male
+IPH-00150,2023-11-20,iPhone 14,128GB,Green,799,4,3196,East,Washington,34,Male
+IPH-00151,2025-07-17,iPhone 13 Pro,256GB,Green,1099,1,1099,North,New York,59,Female
+IPH-00152,2025-01-12,iPhone 15 Plus,256GB,Purple,999,5,4995,South,Atlanta,43,Male
+IPH-00153,2025-10-09,iPhone 14,1TB,Black,1299,7,9093,North,Chicago,42,Female
+IPH-00154,2023-04-14,iPhone 15 Pro,256GB,Red,1099,4,4396,East,Charlotte,55,Female
+IPH-00155,2023-10-18,iPhone 13 Pro,128GB,Red,999,6,5994,South,Atlanta,26,Female
+IPH-00156,2024-05-29,iPhone 15 Pro Max,512GB,Purple,1449,2,2898,South,Miami,60,Male
+IPH-00157,2024-12-16,iPhone 15 Plus,256GB,Red,999,4,3996,North,Boston,53,Male
+IPH-00158,2025-08-06,iPhone 15,128GB,Purple,799,7,5593,Central,Kansas City,59,Female
+IPH-00159,2023-08-19,iPhone 13,512GB,Purple,949,2,1898,East,Washington,65,Female
+IPH-00160,2023-12-16,iPhone 15 Pro,512GB,Green,1249,6,7494,South,Miami,34,Male
+IPH-00161,2024-07-06,iPhone 14 Plus,256GB,Blue,999,4,3996,East,Charlotte,40,Female
+IPH-00162,2023-06-28,iPhone 14 Plus,256GB,Purple,999,7,6993,North,New York,32,Female
+IPH-00163,2024-06-02,iPhone 13,128GB,Blue,699,8,5592,North,New York,54,Male
+IPH-00164,2024-07-26,iPhone 14,128GB,Blue,799,8,6392,North,Chicago,20,Female
+IPH-00165,2023-09-26,iPhone 13 Pro,256GB,Red,1099,1,1099,North,Boston,49,Male
+IPH-00166,2025-04-18,iPhone 13 Pro,128GB,Red,999,2,1998,South,Dallas,32,Male
+IPH-00167,2024-10-07,iPhone 13 Pro,1TB,Red,1499,8,11992,South,Atlanta,21,Female
+IPH-00168,2025-07-15,iPhone 14 Plus,256GB,Green,999,4,3996,North,Boston,53,Male
+IPH-00169,2023-04-27,iPhone 15,128GB,Green,799,2,1598,East,Washington,58,Male
+IPH-00170,2024-03-19,iPhone 15 Pro,128GB,Purple,999,7,6993,South,Atlanta,23,Male
+IPH-00171,2023-09-13,iPhone 13,512GB,Blue,949,2,1898,East,Washington,61,Female
+IPH-00172,2024-03-29,iPhone 14,512GB,Blue,1049,5,5245,North,Chicago,20,Female
+IPH-00173,2025-03-29,iPhone 15 Pro Max,512GB,Purple,1449,6,8694,East,Charlotte,34,Male
+IPH-00174,2025-10-27,iPhone 14,128GB,Red,799,3,2397,North,New York,21,Male
+IPH-00175,2024-03-07,iPhone 14 Plus,256GB,Blue,999,5,4995,East,Philadelphia,43,Female
+IPH-00176,2024-06-12,iPhone 13 Pro,128GB,Red,999,2,1998,Central,Denver,58,Female
+IPH-00177,2025-08-16,iPhone 14 Plus,128GB,Black,899,5,4495,North,New York,19,Female
+IPH-00178,2024-05-24,iPhone 16,128GB,Blue,799,8,6392,West,Los Angeles,64,Male
+IPH-00179,2025-06-14,iPhone 15 Plus,1TB,Red,1399,2,2798,North,Boston,53,Female
+IPH-00180,2023-02-24,iPhone 13 Pro,512GB,Blue,1249,6,7494,South,Miami,62,Male
+IPH-00181,2025-06-25,iPhone 15 Plus,512GB,Green,1149,5,5745,West,Seattle,28,Male
+IPH-00182,2025-12-24,iPhone 14 Pro,256GB,White,1199,7,8393,North,Chicago,31,Female
+IPH-00183,2025-05-13,iPhone 14 Plus,128GB,Black,899,4,3596,East,Washington,48,Female
+IPH-00184,2024-05-20,iPhone 16,128GB,Green,799,4,3196,West,Seattle,32,Male
+IPH-00185,2024-09-01,iPhone 13,1TB,Red,1199,4,4796,East,Philadelphia,26,Male
+IPH-00186,2025-09-05,iPhone 15 Pro Max,128GB,Purple,1199,8,9592,East,Washington,53,Other
+IPH-00187,2024-01-31,iPhone 14 Pro,256GB,Purple,1199,5,5995,North,New York,63,Female
+IPH-00188,2025-02-27,iPhone 15 Pro,256GB,Green,1099,8,8792,East,Washington,46,Male
+IPH-00189,2025-02-02,iPhone 14 Plus,256GB,White,999,4,3996,East,Philadelphia,37,Female
+IPH-00190,2024-12-19,iPhone 13 Pro,128GB,Green,999,3,2997,West,Los Angeles,53,Female
+IPH-00191,2025-10-26,iPhone 15 Pro Max,128GB,Red,1199,3,3597,North,Boston,59,Female
+IPH-00192,2023-06-01,iPhone 15 Plus,128GB,White,899,7,6293,South,Atlanta,31,Male
+IPH-00193,2024-08-21,iPhone 16,128GB,Green,799,8,6392,Central,Austin,51,Male
+IPH-00194,2023-12-18,iPhone 15 Plus,128GB,Red,899,3,2697,West,Los Angeles,52,Female
+IPH-00195,2025-02-07,iPhone 14 Pro,128GB,Blue,1099,6,6594,East,Philadelphia,60,Male
+IPH-00196,2023-12-20,iPhone 14 Pro,512GB,Green,1349,7,9443,Central,Denver,59,Male
+IPH-00197,2024-03-17,iPhone 14 Pro,128GB,White,1099,6,6594,Central,Denver,61,Male
+IPH-00198,2025-04-18,iPhone 15 Pro Max,1TB,Purple,1699,1,1699,West,Seattle,29,Male
+IPH-00199,2024-11-25,iPhone 15 Plus,128GB,Blue,899,4,3596,West,San Francisco,31,Female
+IPH-00200,2025-06-13,iPhone 15,256GB,Red,899,3,2697,South,Miami,31,Female
+IPH-00201,2023-05-28,iPhone 14 Plus,128GB,Purple,899,1,899,East,Charlotte,58,Female
+IPH-00202,2025-12-30,iPhone 15 Pro,128GB,White,999,1,999,South,Miami,31,Female
+IPH-00203,2023-11-14,iPhone 13,256GB,Red,799,4,3196,Central,Kansas City,65,Female
+IPH-00204,2025-08-27,iPhone 13 Pro,512GB,Green,1249,2,2498,South,Miami,28,Female
+IPH-00205,2024-07-09,iPhone 15 Pro,128GB,White,999,7,6993,North,Chicago,44,Male
+IPH-00206,2025-12-31,iPhone 15 Plus,256GB,Green,999,1,999,Central,Denver,19,Female
+IPH-00207,2023-11-22,iPhone 15 Plus,1TB,White,1399,6,8394,South,Dallas,40,Female
+IPH-00208,2025-05-13,iPhone 13,256GB,Purple,799,7,5593,South,Dallas,50,Male
+IPH-00209,2025-02-22,iPhone 16,128GB,White,799,4,3196,South,Atlanta,56,Male
+IPH-00210,2023-04-16,iPhone 15 Pro Max,128GB,Black,1199,5,5995,Central,Kansas City,33,Male
+IPH-00211,2023-04-06,iPhone 14,128GB,Black,799,1,799,South,Dallas,38,Male
+IPH-00212,2023-07-04,iPhone 13,256GB,Black,799,6,4794,Central,Austin,19,Male
+IPH-00213,2023-02-17,iPhone 14,256GB,Green,899,7,6293,East,Charlotte,22,Female
+IPH-00214,2024-07-06,iPhone 15 Pro,128GB,Purple,999,3,2997,West,Los Angeles,43,Female
+IPH-00215,2024-12-11,iPhone 14 Plus,128GB,Purple,899,3,2697,West,Los Angeles,54,Female
+IPH-00216,2025-06-21,iPhone 13,128GB,Blue,699,2,1398,North,New York,20,Other
+IPH-00217,2025-10-02,iPhone 15 Pro Max,256GB,Red,1299,2,2598,North,Chicago,36,Male
+IPH-00218,2023-08-30,iPhone 16,512GB,Green,1049,4,4196,North,Chicago,40,Female
+IPH-00219,2024-02-25,iPhone 14,256GB,Blue,899,6,5394,West,San Francisco,57,Male
+IPH-00220,2024-06-16,iPhone 13,128GB,White,699,8,5592,West,San Francisco,47,Female
+IPH-00221,2023-06-22,iPhone 14,512GB,Black,1049,7,7343,South,Miami,36,Female
+IPH-00222,2025-01-11,iPhone 15,128GB,Black,799,4,3196,East,Philadelphia,58,Female
+IPH-00223,2025-05-02,iPhone 13,512GB,Black,949,2,1898,West,San Francisco,26,Male
+IPH-00224,2023-03-07,iPhone 14 Pro,256GB,White,1199,7,8393,Central,Austin,34,Male
+IPH-00225,2025-09-05,iPhone 14 Pro,256GB,Black,1199,2,2398,North,New York,22,Female
+IPH-00226,2025-07-31,iPhone 14 Pro,128GB,White,1099,1,1099,North,Chicago,26,Female
+IPH-00227,2025-10-15,iPhone 14,256GB,Purple,899,1,899,South,Dallas,47,Female
+IPH-00228,2023-04-28,iPhone 15 Pro Max,512GB,Black,1449,6,8694,North,Boston,20,Male
+IPH-00229,2023-04-24,iPhone 14 Pro,512GB,Black,1349,1,1349,Central,Kansas City,57,Male
+IPH-00230,2023-12-22,iPhone 16,128GB,Red,799,2,1598,East,Washington,40,Male
+IPH-00231,2023-12-24,iPhone 16,128GB,White,799,7,5593,Central,Kansas City,41,Male
+IPH-00232,2024-10-02,iPhone 16,256GB,Black,899,7,6293,South,Atlanta,40,Female
+IPH-00233,2023-02-04,iPhone 14,128GB,Purple,799,2,1598,West,Seattle,46,Female
+IPH-00234,2025-10-12,iPhone 14 Pro,256GB,Red,1199,7,8393,West,San Francisco,56,Female
+IPH-00235,2024-02-25,iPhone 15 Pro,256GB,Blue,1099,3,3297,Central,Austin,40,Male
+IPH-00236,2024-02-19,iPhone 15,128GB,Black,799,8,6392,South,Dallas,43,Female
+IPH-00237,2025-05-05,iPhone 15,256GB,Green,899,6,5394,Central,Denver,45,Male
+IPH-00238,2024-10-16,iPhone 14,512GB,Purple,1049,8,8392,Central,Denver,23,Female
+IPH-00239,2025-10-06,iPhone 15 Plus,256GB,Green,999,8,7992,North,Boston,45,Female
+IPH-00240,2023-01-30,iPhone 13,256GB,Purple,799,8,6392,East,Washington,34,Male
+IPH-00241,2024-09-14,iPhone 14,256GB,Red,899,4,3596,East,Washington,55,Female
+IPH-00242,2023-10-24,iPhone 15 Pro Max,256GB,Black,1299,7,9093,East,Washington,50,Male
+IPH-00243,2023-03-26,iPhone 13 Pro,256GB,Red,1099,4,4396,South,Atlanta,64,Male
+IPH-00244,2024-02-15,iPhone 13 Pro,256GB,Black,1099,8,8792,Central,Austin,23,Male
+IPH-00245,2025-03-10,iPhone 15,256GB,Red,899,4,3596,West,Seattle,47,Female
+IPH-00246,2025-05-21,iPhone 14 Plus,256GB,Red,999,2,1998,North,Boston,28,Female
+IPH-00247,2025-10-27,iPhone 15 Pro,512GB,Blue,1249,3,3747,North,New York,42,Female
+IPH-00248,2024-02-17,iPhone 15 Plus,128GB,Green,899,6,5394,West,Los Angeles,55,Female
+IPH-00249,2024-05-05,iPhone 15,256GB,Blue,899,4,3596,Central,Denver,24,Female
+IPH-00250,2024-03-19,iPhone 14 Plus,128GB,Purple,899,5,4495,Central,Denver,28,Other
+IPH-00251,2025-08-27,iPhone 14,256GB,Black,899,1,899,Central,Kansas City,48,Female
+IPH-00252,2025-12-24,iPhone 14 Pro,128GB,Red,1099,2,2198,East,Philadelphia,40,Female
+IPH-00253,2024-03-02,iPhone 14,128GB,Purple,799,6,4794,East,Charlotte,20,Male
+IPH-00254,2025-07-03,iPhone 15 Pro Max,128GB,Black,1199,3,3597,North,New York,62,Male
+IPH-00255,2025-05-18,iPhone 13,256GB,White,799,8,6392,West,San Francisco,39,Female
+IPH-00256,2023-11-10,iPhone 16,128GB,Red,799,7,5593,North,Chicago,27,Female
+IPH-00257,2023-05-20,iPhone 15 Plus,256GB,Blue,999,7,6993,East,Charlotte,64,Male
+IPH-00258,2024-08-21,iPhone 16,128GB,Green,799,8,6392,West,Los Angeles,36,Male
+IPH-00259,2024-05-15,iPhone 14,256GB,White,899,8,7192,West,San Francisco,39,Female
+IPH-00260,2023-03-26,iPhone 14 Plus,256GB,Purple,999,1,999,North,Boston,45,Female
+IPH-00261,2023-12-12,iPhone 13 Pro,256GB,White,1099,8,8792,North,New York,25,Female
+IPH-00262,2025-10-23,iPhone 16,128GB,Red,799,4,3196,East,Philadelphia,59,Female
+IPH-00263,2023-06-12,iPhone 15,128GB,Blue,799,1,799,Central,Denver,27,Male
+IPH-00264,2023-08-10,iPhone 16,256GB,Purple,899,6,5394,West,Seattle,42,Male
+IPH-00265,2023-05-03,iPhone 15 Plus,512GB,Blue,1149,7,8043,North,Chicago,22,Female
+IPH-00266,2025-04-24,iPhone 14 Pro,512GB,Green,1349,7,9443,South,Dallas,23,Female
+IPH-00267,2023-06-27,iPhone 15 Plus,256GB,Purple,999,3,2997,North,Boston,38,Female
+IPH-00268,2023-07-25,iPhone 15 Pro,128GB,Black,999,6,5994,Central,Kansas City,57,Male
+IPH-00269,2023-10-31,iPhone 15,256GB,Green,899,5,4495,Central,Austin,65,Male
+IPH-00270,2024-10-11,iPhone 14 Pro,256GB,White,1199,8,9592,North,Boston,29,Male
+IPH-00271,2024-06-25,iPhone 15 Plus,1TB,Purple,1399,1,1399,North,Chicago,61,Male
+IPH-00272,2025-05-06,iPhone 13,512GB,Blue,949,6,5694,West,Seattle,61,Male
+IPH-00273,2024-04-21,iPhone 13 Pro,256GB,Red,1099,7,7693,South,Miami,49,Male
+IPH-00274,2025-06-09,iPhone 16,256GB,Green,899,5,4495,East,Philadelphia,35,Male
+IPH-00275,2024-01-19,iPhone 14 Pro,128GB,Blue,1099,4,4396,East,Charlotte,24,Female
+IPH-00276,2023-10-26,iPhone 15 Plus,512GB,Black,1149,2,2298,Central,Kansas City,45,Male
+IPH-00277,2023-12-26,iPhone 15 Pro Max,128GB,Purple,1199,2,2398,South,Dallas,43,Male
+IPH-00278,2024-01-28,iPhone 15 Pro,256GB,Blue,1099,7,7693,North,Boston,55,Female
+IPH-00279,2025-02-13,iPhone 14 Plus,128GB,Black,899,3,2697,South,Dallas,44,Male
+IPH-00280,2025-03-30,iPhone 13,256GB,Purple,799,2,1598,West,San Francisco,23,Female
+IPH-00281,2023-07-19,iPhone 14 Pro,128GB,Blue,1099,7,7693,South,Miami,26,Female
+IPH-00282,2023-12-10,iPhone 14 Plus,128GB,White,899,8,7192,West,Los Angeles,26,Female
+IPH-00283,2025-09-14,iPhone 13,128GB,Black,699,4,2796,Central,Austin,29,Male
+IPH-00284,2025-08-08,iPhone 16,256GB,Red,899,6,5394,West,Los Angeles,47,Male
+IPH-00285,2024-01-29,iPhone 14 Pro,512GB,Purple,1349,8,10792,East,Charlotte,40,Female
+IPH-00286,2024-03-22,iPhone 13,256GB,Green,799,4,3196,East,Philadelphia,39,Male
+IPH-00287,2023-08-04,iPhone 15 Plus,128GB,Purple,899,7,6293,West,Los Angeles,56,Male
+IPH-00288,2023-12-11,iPhone 16,512GB,Blue,1049,1,1049,Central,Denver,24,Female
+IPH-00289,2025-12-26,iPhone 15 Pro Max,512GB,White,1449,5,7245,East,Philadelphia,44,Female
+IPH-00290,2025-11-06,iPhone 13 Pro,128GB,Blue,999,6,5994,North,Chicago,54,Male
+IPH-00291,2023-09-05,iPhone 13,128GB,Red,699,6,4194,West,Los Angeles,56,Female
+IPH-00292,2025-06-11,iPhone 16,128GB,White,799,3,2397,West,Seattle,38,Female
+IPH-00293,2025-12-16,iPhone 14 Plus,128GB,Purple,899,8,7192,North,Chicago,38,Female
+IPH-00294,2025-07-04,iPhone 15 Pro,512GB,White,1249,5,6245,South,Atlanta,58,Female
+IPH-00295,2023-08-17,iPhone 15,1TB,Purple,1299,5,6495,Central,Denver,27,Male
+IPH-00296,2025-03-29,iPhone 15 Pro Max,128GB,Blue,1199,2,2398,South,Miami,25,Female
+IPH-00297,2025-03-23,iPhone 13 Pro,256GB,Purple,1099,2,2198,East,Philadelphia,59,Male
+IPH-00298,2024-03-18,iPhone 15 Plus,1TB,Red,1399,2,2798,East,Philadelphia,29,Female
+IPH-00299,2024-03-29,iPhone 16,512GB,White,1049,6,6294,Central,Denver,40,Female
+IPH-00300,2025-05-22,iPhone 13 Pro,256GB,Red,1099,2,2198,South,Dallas,28,Male
+IPH-00301,2023-10-30,iPhone 15 Plus,128GB,Green,899,3,2697,North,New York,24,Male
+IPH-00302,2024-03-13,iPhone 14 Pro,128GB,Black,1099,4,4396,Central,Austin,30,Female
+IPH-00303,2024-03-06,iPhone 15 Pro,512GB,White,1249,6,7494,North,New York,62,Male
+IPH-00304,2025-08-08,iPhone 15 Pro Max,128GB,White,1199,5,5995,North,Boston,43,Male
+IPH-00305,2023-06-24,iPhone 15,128GB,Red,799,7,5593,North,Boston,63,Male
+IPH-00306,2025-03-27,iPhone 14 Pro,512GB,Purple,1349,2,2698,East,Charlotte,20,Male
+IPH-00307,2023-12-05,iPhone 15 Plus,128GB,Green,899,3,2697,Central,Denver,42,Male
+IPH-00308,2025-09-27,iPhone 15,256GB,White,899,7,6293,West,Seattle,56,Male
+IPH-00309,2024-01-05,iPhone 14,256GB,Black,899,6,5394,West,Los Angeles,56,Male
+IPH-00310,2024-01-21,iPhone 15 Pro,512GB,Green,1249,2,2498,Central,Austin,35,Male
+IPH-00311,2024-11-05,iPhone 13,128GB,Green,699,8,5592,East,Philadelphia,60,Female
+IPH-00312,2025-08-26,iPhone 15 Pro,256GB,White,1099,5,5495,Central,Austin,55,Male
+IPH-00313,2025-10-21,iPhone 14,256GB,Blue,899,3,2697,South,Miami,57,Female
+IPH-00314,2024-06-27,iPhone 14,256GB,Black,899,3,2697,East,Philadelphia,40,Female
+IPH-00315,2024-04-01,iPhone 15 Pro Max,128GB,Blue,1199,7,8393,Central,Austin,63,Female
+IPH-00316,2025-03-28,iPhone 15 Pro,128GB,Red,999,5,4995,Central,Denver,53,Female
+IPH-00317,2025-05-21,iPhone 15,512GB,Blue,1049,5,5245,West,Los Angeles,29,Female
+IPH-00318,2025-03-26,iPhone 16,256GB,Green,899,1,899,West,San Francisco,62,Male
+IPH-00319,2023-01-19,iPhone 13 Pro,256GB,Black,1099,4,4396,South,Dallas,60,Male
+IPH-00320,2025-12-01,iPhone 14 Plus,256GB,Red,999,2,1998,North,New York,26,Male
+IPH-00321,2023-05-26,iPhone 15 Pro Max,128GB,Blue,1199,3,3597,South,Dallas,22,Female
+IPH-00322,2023-05-26,iPhone 13,1TB,Purple,1199,1,1199,North,New York,43,Male
+IPH-00323,2023-12-04,iPhone 13,256GB,Red,799,7,5593,East,Charlotte,48,Male
+IPH-00324,2024-05-27,iPhone 15 Pro,256GB,White,1099,6,6594,South,Dallas,21,Male
+IPH-00325,2025-05-26,iPhone 15 Pro,128GB,Red,999,3,2997,West,Los Angeles,58,Female
+IPH-00326,2025-04-18,iPhone 15 Plus,512GB,White,1149,8,9192,North,Boston,27,Female
+IPH-00327,2025-12-15,iPhone 14 Pro,512GB,Blue,1349,6,8094,North,New York,45,Female
+IPH-00328,2024-11-14,iPhone 15,256GB,Black,899,4,3596,West,Los Angeles,62,Male
+IPH-00329,2025-04-03,iPhone 15 Plus,256GB,Blue,999,6,5994,West,Los Angeles,39,Female
+IPH-00330,2025-03-25,iPhone 13,128GB,White,699,3,2097,East,Charlotte,55,Male
+IPH-00331,2024-08-15,iPhone 14 Pro,512GB,Purple,1349,5,6745,Central,Austin,41,Male
+IPH-00332,2024-10-21,iPhone 16,256GB,Purple,899,8,7192,East,Philadelphia,65,Female
+IPH-00333,2024-01-03,iPhone 14 Pro,256GB,Red,1199,5,5995,East,Charlotte,41,Female
+IPH-00334,2023-08-26,iPhone 16,256GB,Black,899,5,4495,North,Chicago,24,Female
+IPH-00335,2025-02-16,iPhone 15 Plus,512GB,Red,1149,4,4596,East,Charlotte,19,Male
+IPH-00336,2024-11-17,iPhone 13 Pro,512GB,White,1249,8,9992,North,Chicago,27,Male
+IPH-00337,2023-10-01,iPhone 14 Plus,512GB,Black,1149,4,4596,North,New York,61,Male
+IPH-00338,2023-09-03,iPhone 15 Pro,512GB,White,1249,3,3747,Central,Kansas City,52,Female
+IPH-00339,2023-01-10,iPhone 15 Plus,256GB,Blue,999,3,2997,West,Seattle,65,Male
+IPH-00340,2023-08-12,iPhone 15 Plus,512GB,Green,1149,4,4596,Central,Denver,36,Male
+IPH-00341,2024-05-07,iPhone 14,256GB,Green,899,3,2697,South,Atlanta,65,Male
+IPH-00342,2024-08-22,iPhone 15 Pro,128GB,Green,999,1,999,South,Miami,21,Male
+IPH-00343,2025-06-04,iPhone 15,256GB,Green,899,6,5394,West,Seattle,34,Female
+IPH-00344,2024-05-04,iPhone 13 Pro,128GB,White,999,5,4995,Central,Kansas City,20,Male
+IPH-00345,2023-05-03,iPhone 16,128GB,Red,799,5,3995,Central,Denver,26,Male
+IPH-00346,2024-09-29,iPhone 14,128GB,Black,799,1,799,North,Boston,56,Male
+IPH-00347,2025-01-09,iPhone 13 Pro,256GB,Blue,1099,2,2198,South,Miami,39,Female
+IPH-00348,2023-07-15,iPhone 15 Pro Max,512GB,Red,1449,2,2898,North,Chicago,46,Male
+IPH-00349,2023-06-04,iPhone 15 Plus,128GB,Red,899,2,1798,Central,Austin,52,Male
+IPH-00350,2024-06-07,iPhone 16,256GB,Blue,899,5,4495,South,Atlanta,55,Female
+IPH-00351,2024-01-29,iPhone 15 Pro,256GB,Green,1099,1,1099,East,Charlotte,18,Female
+IPH-00352,2025-06-07,iPhone 15 Plus,256GB,Purple,999,6,5994,West,San Francisco,28,Female
+IPH-00353,2023-07-15,iPhone 15 Pro Max,256GB,Green,1299,4,5196,West,Los Angeles,20,Female
+IPH-00354,2025-06-22,iPhone 14 Pro,256GB,Red,1199,1,1199,North,New York,45,Female
+IPH-00355,2024-07-22,iPhone 15 Plus,128GB,Red,899,8,7192,South,Atlanta,63,Female
+IPH-00356,2025-11-29,iPhone 15 Pro,1TB,Green,1499,2,2998,Central,Denver,27,Female
+IPH-00357,2024-06-11,iPhone 13,256GB,Green,799,7,5593,Central,Austin,38,Male
+IPH-00358,2025-03-10,iPhone 13 Pro,512GB,Red,1249,6,7494,North,Boston,26,Male
+IPH-00359,2023-05-23,iPhone 15 Pro,128GB,Red,999,5,4995,Central,Kansas City,53,Female
+IPH-00360,2025-10-30,iPhone 13 Pro,128GB,Purple,999,6,5994,East,Philadelphia,43,Female
+IPH-00361,2025-05-10,iPhone 16,256GB,Blue,899,7,6293,North,Boston,29,Male
+IPH-00362,2025-12-18,iPhone 16,128GB,Black,799,1,799,West,San Francisco,44,Female
+IPH-00363,2024-03-31,iPhone 15 Plus,128GB,Black,899,6,5394,South,Dallas,40,Male
+IPH-00364,2024-07-23,iPhone 14,128GB,Red,799,1,799,Central,Kansas City,33,Female
+IPH-00365,2024-01-22,iPhone 15 Pro Max,256GB,White,1299,8,10392,North,New York,60,Male
+IPH-00366,2023-02-21,iPhone 13 Pro,128GB,White,999,2,1998,West,Los Angeles,44,Female
+IPH-00367,2023-10-22,iPhone 14,256GB,Purple,899,4,3596,East,Philadelphia,31,Female
+IPH-00368,2023-04-30,iPhone 15 Plus,256GB,Black,999,3,2997,West,Seattle,37,Female
+IPH-00369,2023-01-07,iPhone 14 Plus,256GB,White,999,4,3996,West,Seattle,36,Male
+IPH-00370,2024-01-13,iPhone 15,128GB,Blue,799,6,4794,East,Charlotte,59,Female
+IPH-00371,2025-12-09,iPhone 13,512GB,Red,949,7,6643,South,Dallas,46,Male
+IPH-00372,2025-10-15,iPhone 14,512GB,Red,1049,5,5245,West,Los Angeles,65,Female
+IPH-00373,2025-05-19,iPhone 14 Plus,256GB,White,999,4,3996,East,Washington,34,Other
+IPH-00374,2023-12-21,iPhone 13,256GB,Blue,799,1,799,Central,Austin,18,Other
+IPH-00375,2025-03-06,iPhone 14,128GB,Purple,799,4,3196,South,Dallas,63,Female
+IPH-00376,2025-10-16,iPhone 15,128GB,Green,799,5,3995,East,Washington,53,Other
+IPH-00377,2023-06-29,iPhone 16,256GB,Blue,899,3,2697,West,Seattle,39,Female
+IPH-00378,2025-12-06,iPhone 15 Pro Max,256GB,White,1299,3,3897,East,Charlotte,28,Female
+IPH-00379,2025-02-21,iPhone 13 Pro,256GB,Green,1099,1,1099,East,Washington,50,Female
+IPH-00380,2024-01-18,iPhone 15 Plus,128GB,Purple,899,5,4495,South,Miami,32,Female
+IPH-00381,2023-10-19,iPhone 15 Plus,512GB,Blue,1149,3,3447,North,Chicago,28,Male
+IPH-00382,2023-05-16,iPhone 14 Plus,128GB,White,899,5,4495,East,Philadelphia,63,Male
+IPH-00383,2023-09-06,iPhone 14 Plus,512GB,Blue,1149,2,2298,Central,Kansas City,47,Male
+IPH-00384,2023-06-28,iPhone 15 Pro,1TB,Green,1499,4,5996,South,Miami,23,Male
+IPH-00385,2023-03-22,iPhone 15 Pro,256GB,White,1099,2,2198,South,Dallas,62,Female
+IPH-00386,2023-10-28,iPhone 13,128GB,Black,699,7,4893,South,Miami,57,Female
+IPH-00387,2025-12-10,iPhone 14,256GB,White,899,2,1798,East,Philadelphia,34,Female
+IPH-00388,2025-04-09,iPhone 13,128GB,Red,699,2,1398,South,Dallas,46,Male
+IPH-00389,2023-02-06,iPhone 13,256GB,Purple,799,5,3995,Central,Denver,55,Male
+IPH-00390,2025-04-20,iPhone 15 Pro Max,512GB,Purple,1449,2,2898,East,Washington,52,Female
+IPH-00391,2024-05-03,iPhone 13,128GB,White,699,8,5592,Central,Kansas City,54,Female
+IPH-00392,2025-05-25,iPhone 15 Plus,128GB,Green,899,6,5394,West,Seattle,56,Male
+IPH-00393,2025-07-22,iPhone 14 Plus,128GB,Blue,899,1,899,Central,Austin,20,Female
+IPH-00394,2025-08-21,iPhone 14,256GB,White,899,7,6293,East,Washington,26,Male
+IPH-00395,2023-02-26,iPhone 16,128GB,Blue,799,4,3196,West,San Francisco,38,Female
+IPH-00396,2024-09-12,iPhone 15,128GB,Blue,799,7,5593,South,Miami,44,Male
+IPH-00397,2024-06-28,iPhone 16,1TB,Black,1299,3,3897,North,Boston,64,Male
+IPH-00398,2025-06-15,iPhone 13 Pro,256GB,Green,1099,5,5495,North,New York,32,Female
+IPH-00399,2024-02-25,iPhone 13 Pro,128GB,Blue,999,8,7992,South,Miami,52,Female
+IPH-00400,2024-07-15,iPhone 15,512GB,White,1049,1,1049,North,Chicago,32,Male
+IPH-00401,2023-10-11,iPhone 14 Plus,512GB,Black,1149,1,1149,South,Atlanta,26,Female
+IPH-00402,2023-06-21,iPhone 15,256GB,Black,899,4,3596,East,Philadelphia,52,Other
+IPH-00403,2025-04-24,iPhone 15 Pro,512GB,Red,1249,4,4996,South,Miami,62,Female
+IPH-00404,2023-12-11,iPhone 13 Pro,512GB,Blue,1249,6,7494,Central,Austin,33,Female
+IPH-00405,2025-07-30,iPhone 15 Pro,128GB,Green,999,4,3996,East,Charlotte,30,Male
+IPH-00406,2024-01-07,iPhone 13,128GB,Green,699,1,699,West,Los Angeles,46,Female
+IPH-00407,2024-06-19,iPhone 15 Pro,512GB,Red,1249,8,9992,East,Charlotte,24,Female
+IPH-00408,2023-03-08,iPhone 14 Plus,256GB,Blue,999,4,3996,South,Atlanta,40,Female
+IPH-00409,2023-12-03,iPhone 15 Plus,128GB,White,899,4,3596,West,Los Angeles,48,Female
+IPH-00410,2024-02-20,iPhone 14 Plus,256GB,Green,999,8,7992,West,Los Angeles,31,Male
+IPH-00411,2024-01-21,iPhone 14,512GB,Red,1049,5,5245,Central,Kansas City,20,Female
+IPH-00412,2023-04-12,iPhone 15 Plus,1TB,Green,1399,7,9793,East,Washington,39,Female
+IPH-00413,2025-07-03,iPhone 15 Pro,256GB,Red,1099,7,7693,North,Boston,59,Male
+IPH-00414,2025-08-10,iPhone 15 Plus,512GB,Black,1149,5,5745,Central,Austin,20,Male
+IPH-00415,2024-06-19,iPhone 15 Pro,512GB,Red,1249,2,2498,West,San Francisco,38,Female
+IPH-00416,2023-04-13,iPhone 14 Plus,256GB,Red,999,3,2997,South,Atlanta,41,Male
+IPH-00417,2023-06-30,iPhone 13,128GB,White,699,2,1398,North,Boston,51,Male
+IPH-00418,2025-03-09,iPhone 14 Plus,128GB,Black,899,6,5394,North,New York,47,Female
+IPH-00419,2023-08-20,iPhone 16,512GB,Red,1049,6,6294,South,Atlanta,40,Male
+IPH-00420,2024-04-17,iPhone 14 Pro,128GB,Green,1099,7,7693,East,Philadelphia,32,Male
+IPH-00421,2023-01-04,iPhone 15 Plus,128GB,Black,899,8,7192,South,Miami,26,Female
+IPH-00422,2024-06-27,iPhone 14,128GB,Red,799,1,799,West,Seattle,47,Female
+IPH-00423,2023-11-18,iPhone 16,256GB,White,899,1,899,West,Los Angeles,30,Other
+IPH-00424,2024-06-29,iPhone 14,128GB,Green,799,2,1598,East,Philadelphia,57,Female
+IPH-00425,2023-04-16,iPhone 14 Plus,128GB,Purple,899,7,6293,West,San Francisco,51,Male
+IPH-00426,2023-07-06,iPhone 14 Plus,256GB,Black,999,6,5994,North,New York,51,Male
+IPH-00427,2025-12-21,iPhone 16,256GB,Black,899,3,2697,North,New York,59,Male
+IPH-00428,2025-07-24,iPhone 13,128GB,White,699,8,5592,North,Chicago,53,Male
+IPH-00429,2023-01-31,iPhone 15 Pro,512GB,Blue,1249,4,4996,Central,Austin,42,Other
+IPH-00430,2024-06-07,iPhone 13 Pro,512GB,Red,1249,8,9992,North,New York,22,Male
+IPH-00431,2023-03-09,iPhone 16,128GB,White,799,6,4794,Central,Austin,35,Male
+IPH-00432,2023-10-02,iPhone 14 Pro,128GB,Blue,1099,6,6594,South,Atlanta,59,Female
+IPH-00433,2024-05-10,iPhone 15 Pro Max,256GB,Black,1299,7,9093,East,Washington,51,Male
+IPH-00434,2023-02-21,iPhone 14,128GB,Purple,799,5,3995,North,New York,32,Other
+IPH-00435,2025-07-19,iPhone 14,512GB,Red,1049,1,1049,North,New York,46,Male
+IPH-00436,2025-12-22,iPhone 14 Plus,128GB,White,899,3,2697,East,Washington,64,Female
+IPH-00437,2023-08-31,iPhone 15,256GB,Blue,899,1,899,West,San Francisco,56,Male
+IPH-00438,2024-09-01,iPhone 15 Pro Max,512GB,White,1449,2,2898,South,Miami,53,Female
+IPH-00439,2024-07-01,iPhone 15,256GB,Red,899,8,7192,Central,Kansas City,38,Male
+IPH-00440,2024-08-01,iPhone 14 Pro,128GB,Black,1099,4,4396,South,Atlanta,24,Male
+IPH-00441,2025-07-07,iPhone 15 Pro,128GB,Red,999,1,999,West,Seattle,22,Male
+IPH-00442,2024-11-23,iPhone 15 Pro,128GB,Purple,999,1,999,West,Seattle,30,Male
+IPH-00443,2025-10-07,iPhone 15 Pro Max,256GB,Black,1299,6,7794,East,Washington,51,Male
+IPH-00444,2025-04-08,iPhone 15,256GB,Red,899,4,3596,East,Charlotte,36,Female
+IPH-00445,2025-07-07,iPhone 13,256GB,Blue,799,2,1598,South,Miami,45,Female
+IPH-00446,2024-12-21,iPhone 14 Pro,256GB,Purple,1199,7,8393,East,Philadelphia,47,Male
+IPH-00447,2023-01-28,iPhone 14,256GB,Black,899,7,6293,Central,Austin,47,Female
+IPH-00448,2025-01-14,iPhone 14,256GB,Black,899,8,7192,Central,Austin,33,Male
+IPH-00449,2024-02-21,iPhone 13 Pro,512GB,White,1249,2,2498,Central,Kansas City,46,Male
+IPH-00450,2025-03-03,iPhone 14 Plus,256GB,Green,999,7,6993,Central,Denver,35,Female
+IPH-00451,2023-06-26,iPhone 14 Plus,128GB,Blue,899,1,899,South,Dallas,35,Male
+IPH-00452,2024-01-06,iPhone 15,128GB,Purple,799,8,6392,North,New York,19,Female
+IPH-00453,2025-10-09,iPhone 15 Pro Max,512GB,White,1449,7,10143,East,Washington,47,Male
+IPH-00454,2025-08-26,iPhone 14 Pro,128GB,Green,1099,8,8792,Central,Kansas City,49,Male
+IPH-00455,2023-08-05,iPhone 15 Plus,512GB,Purple,1149,2,2298,West,San Francisco,19,Male
+IPH-00456,2023-02-28,iPhone 16,512GB,Red,1049,6,6294,South,Atlanta,46,Male
+IPH-00457,2025-01-18,iPhone 13,256GB,White,799,5,3995,Central,Austin,38,Female
+IPH-00458,2023-06-09,iPhone 13,128GB,White,699,3,2097,Central,Austin,19,Male
+IPH-00459,2025-06-04,iPhone 16,128GB,White,799,2,1598,South,Miami,35,Male
+IPH-00460,2025-09-16,iPhone 16,128GB,Purple,799,8,6392,Central,Denver,63,Male
+IPH-00461,2024-07-31,iPhone 15,256GB,Red,899,5,4495,East,Charlotte,18,Male
+IPH-00462,2023-01-14,iPhone 15,512GB,Green,1049,2,2098,South,Dallas,56,Male
+IPH-00463,2023-06-01,iPhone 13,128GB,Black,699,4,2796,Central,Denver,43,Female
+IPH-00464,2023-11-19,iPhone 16,128GB,Green,799,5,3995,South,Atlanta,44,Male
+IPH-00465,2024-08-24,iPhone 13 Pro,1TB,White,1499,6,8994,South,Dallas,51,Female
+IPH-00466,2024-11-07,iPhone 14,256GB,Purple,899,7,6293,North,Boston,47,Male
+IPH-00467,2024-06-06,iPhone 14,256GB,Blue,899,5,4495,South,Miami,19,Female
+IPH-00468,2024-09-03,iPhone 15 Plus,1TB,Purple,1399,4,5596,North,Chicago,48,Male
+IPH-00469,2025-05-27,iPhone 14 Plus,256GB,Black,999,5,4995,South,Atlanta,59,Female
+IPH-00470,2023-03-26,iPhone 16,128GB,White,799,3,2397,Central,Austin,52,Female
+IPH-00471,2023-08-08,iPhone 15 Plus,128GB,Red,899,4,3596,South,Dallas,39,Female
+IPH-00472,2023-05-17,iPhone 15 Pro,512GB,White,1249,7,8743,West,Seattle,57,Male
+IPH-00473,2024-09-15,iPhone 14 Pro,256GB,Red,1199,1,1199,Central,Kansas City,63,Female
+IPH-00474,2023-02-04,iPhone 15 Plus,256GB,Black,999,6,5994,West,San Francisco,22,Male
+IPH-00475,2023-11-28,iPhone 15 Pro Max,256GB,Green,1299,2,2598,North,Chicago,60,Male
+IPH-00476,2024-06-25,iPhone 14 Pro,512GB,White,1349,1,1349,South,Dallas,32,Male
+IPH-00477,2025-09-23,iPhone 15,512GB,Green,1049,7,7343,South,Atlanta,64,Female
+IPH-00478,2024-09-06,iPhone 16,256GB,Blue,899,2,1798,East,Charlotte,34,Female
+IPH-00479,2025-07-02,iPhone 15 Plus,128GB,Purple,899,2,1798,East,Philadelphia,60,Male
+IPH-00480,2023-08-18,iPhone 15,256GB,Purple,899,2,1798,East,Philadelphia,29,Female
+IPH-00481,2023-11-11,iPhone 15 Pro,512GB,Purple,1249,6,7494,Central,Austin,59,Female
+IPH-00482,2024-12-29,iPhone 15 Pro Max,256GB,Red,1299,8,10392,West,Los Angeles,26,Other
+IPH-00483,2023-03-15,iPhone 13 Pro,512GB,White,1249,4,4996,South,Atlanta,39,Male
+IPH-00484,2023-09-05,iPhone 14 Plus,256GB,Red,999,5,4995,North,Boston,33,Female
+IPH-00485,2024-09-09,iPhone 16,128GB,Green,799,4,3196,North,Chicago,56,Male
+IPH-00486,2024-11-04,iPhone 13,256GB,Blue,799,4,3196,East,Washington,45,Female
+IPH-00487,2023-05-14,iPhone 14 Pro,256GB,Purple,1199,4,4796,South,Miami,40,Male
+IPH-00488,2025-07-24,iPhone 15 Pro,128GB,Black,999,6,5994,Central,Austin,31,Male
+IPH-00489,2025-03-24,iPhone 15 Plus,512GB,Blue,1149,3,3447,South,Dallas,50,Female
+IPH-00490,2025-08-17,iPhone 15,512GB,Red,1049,4,4196,South,Dallas,29,Male
+IPH-00491,2025-10-31,iPhone 13 Pro,512GB,Red,1249,2,2498,East,Washington,36,Male
+IPH-00492,2025-06-09,iPhone 15 Plus,256GB,Purple,999,1,999,South,Atlanta,44,Female
+IPH-00493,2024-09-04,iPhone 15,128GB,Black,799,8,6392,South,Dallas,48,Other
+IPH-00494,2025-08-01,iPhone 14,128GB,White,799,7,5593,North,New York,64,Male
+IPH-00495,2024-07-20,iPhone 15,128GB,White,799,8,6392,East,Philadelphia,42,Male
+IPH-00496,2025-03-22,iPhone 14 Plus,256GB,Purple,999,4,3996,North,New York,58,Female
+IPH-00497,2025-02-14,iPhone 13 Pro,512GB,Black,1249,4,4996,Central,Denver,32,Male
+IPH-00498,2023-07-18,iPhone 14 Plus,128GB,Green,899,5,4495,East,Charlotte,20,Male
+IPH-00499,2024-08-07,iPhone 13,128GB,Red,699,5,3495,South,Atlanta,26,Male
+IPH-00500,2023-07-24,iPhone 14 Plus,512GB,Blue,1149,2,2298,South,Atlanta,54,Female
+IPH-00501,2023-04-29,iPhone 16,256GB,Blue,899,2,1798,East,Charlotte,21,Male
+IPH-00502,2025-01-08,iPhone 15 Pro,512GB,Green,1249,5,6245,West,San Francisco,45,Male
+IPH-00503,2023-01-30,iPhone 15 Pro,128GB,Green,999,8,7992,East,Washington,21,Male
+IPH-00504,2025-12-22,iPhone 14 Pro,256GB,Black,1199,1,1199,Central,Kansas City,31,Male
+IPH-00505,2024-10-22,iPhone 14,128GB,Green,799,8,6392,South,Atlanta,35,Male
+IPH-00506,2023-05-09,iPhone 15,128GB,Black,799,5,3995,North,Chicago,55,Male
+IPH-00507,2023-09-19,iPhone 14,128GB,Green,799,3,2397,West,Seattle,50,Male
+IPH-00508,2023-03-24,iPhone 16,256GB,Purple,899,5,4495,Central,Kansas City,40,Other
+IPH-00509,2025-07-20,iPhone 15 Pro Max,256GB,Purple,1299,7,9093,East,Philadelphia,34,Male
+IPH-00510,2023-03-09,iPhone 15 Pro,1TB,Green,1499,1,1499,East,Philadelphia,39,Female
+IPH-00511,2025-05-23,iPhone 14,128GB,Black,799,2,1598,East,Charlotte,26,Female
+IPH-00512,2023-02-13,iPhone 13,512GB,Black,949,2,1898,West,San Francisco,39,Male
+IPH-00513,2023-04-29,iPhone 15,256GB,Purple,899,3,2697,South,Miami,62,Female
+IPH-00514,2025-12-10,iPhone 15 Plus,128GB,Purple,899,8,7192,Central,Kansas City,62,Female
+IPH-00515,2023-05-22,iPhone 14,512GB,Green,1049,2,2098,East,Charlotte,28,Female
+IPH-00516,2024-12-05,iPhone 14 Pro,512GB,Green,1349,7,9443,West,San Francisco,63,Female
+IPH-00517,2024-02-22,iPhone 15,128GB,Purple,799,3,2397,North,Boston,38,Female
+IPH-00518,2023-09-12,iPhone 14,128GB,Black,799,3,2397,East,Charlotte,46,Male
+IPH-00519,2023-12-08,iPhone 15 Pro,256GB,Green,1099,4,4396,South,Miami,57,Female
+IPH-00520,2024-04-18,iPhone 15 Pro,512GB,Purple,1249,4,4996,West,Seattle,27,Female
+IPH-00521,2024-07-27,iPhone 16,256GB,Red,899,4,3596,South,Dallas,23,Female
+IPH-00522,2025-10-17,iPhone 13 Pro,256GB,Black,1099,6,6594,East,Washington,28,Male
+IPH-00523,2025-10-07,iPhone 15 Pro Max,128GB,Black,1199,4,4796,East,Washington,23,Female
+IPH-00524,2023-01-02,iPhone 14,256GB,Black,899,3,2697,East,Philadelphia,23,Female
+IPH-00525,2023-12-29,iPhone 14 Plus,128GB,Blue,899,5,4495,East,Philadelphia,28,Female
+IPH-00526,2023-06-10,iPhone 16,128GB,Red,799,6,4794,North,New York,60,Male
+IPH-00527,2024-03-05,iPhone 15 Plus,1TB,Red,1399,5,6995,West,Los Angeles,64,Female
+IPH-00528,2025-10-17,iPhone 15 Plus,256GB,Black,999,1,999,South,Miami,32,Other
+IPH-00529,2024-10-11,iPhone 14 Pro,256GB,Blue,1199,4,4796,South,Atlanta,20,Male
+IPH-00530,2024-08-07,iPhone 15,256GB,Purple,899,7,6293,North,Chicago,25,Female
+IPH-00531,2025-08-19,iPhone 14 Plus,128GB,Purple,899,2,1798,South,Atlanta,19,Male
+IPH-00532,2025-01-08,iPhone 16,128GB,Black,799,7,5593,North,New York,46,Male
+IPH-00533,2024-01-11,iPhone 14,256GB,Green,899,6,5394,East,Philadelphia,51,Male
+IPH-00534,2024-12-31,iPhone 14,256GB,Blue,899,6,5394,Central,Kansas City,55,Female
+IPH-00535,2023-06-20,iPhone 15 Pro,128GB,Black,999,1,999,West,Los Angeles,65,Female
+IPH-00536,2024-04-03,iPhone 15 Pro Max,128GB,White,1199,6,7194,South,Atlanta,24,Male
+IPH-00537,2023-04-13,iPhone 13,512GB,Blue,949,8,7592,Central,Denver,55,Female
+IPH-00538,2023-06-22,iPhone 16,256GB,Black,899,2,1798,South,Atlanta,43,Female
+IPH-00539,2025-09-26,iPhone 15 Plus,512GB,Black,1149,8,9192,West,Seattle,22,Male
+IPH-00540,2023-11-07,iPhone 14,256GB,Green,899,3,2697,South,Atlanta,25,Female
+IPH-00541,2023-10-14,iPhone 14,256GB,Blue,899,4,3596,South,Dallas,62,Male
+IPH-00542,2025-02-23,iPhone 15 Pro Max,256GB,Red,1299,6,7794,West,Los Angeles,47,Male
+IPH-00543,2023-07-31,iPhone 15 Pro Max,128GB,Blue,1199,3,3597,West,San Francisco,21,Female
+IPH-00544,2024-10-31,iPhone 13,256GB,Purple,799,8,6392,North,New York,47,Male
+IPH-00545,2023-02-24,iPhone 13 Pro,256GB,Black,1099,3,3297,Central,Austin,40,Male
+IPH-00546,2025-06-27,iPhone 14,1TB,Green,1299,7,9093,North,Chicago,48,Female
+IPH-00547,2024-12-21,iPhone 14,128GB,White,799,6,4794,South,Atlanta,46,Female
+IPH-00548,2025-09-01,iPhone 13,512GB,Purple,949,3,2847,South,Dallas,41,Male
+IPH-00549,2023-09-30,iPhone 15,256GB,Blue,899,3,2697,West,Seattle,22,Female
+IPH-00550,2024-06-03,iPhone 14,256GB,Green,899,3,2697,West,San Francisco,23,Female
+IPH-00551,2023-01-06,iPhone 14 Pro,128GB,Blue,1099,2,2198,Central,Kansas City,46,Female
+IPH-00552,2023-09-10,iPhone 15 Pro,128GB,Red,999,3,2997,South,Miami,25,Male
+IPH-00553,2024-09-24,iPhone 15 Pro,128GB,White,999,5,4995,South,Dallas,48,Female
+IPH-00554,2025-04-01,iPhone 16,512GB,Red,1049,4,4196,East,Philadelphia,28,Female
+IPH-00555,2023-08-15,iPhone 14 Plus,512GB,Purple,1149,6,6894,West,Los Angeles,60,Female
+IPH-00556,2024-06-27,iPhone 15 Plus,512GB,Green,1149,5,5745,West,Seattle,40,Female
+IPH-00557,2025-05-29,iPhone 15 Pro Max,128GB,Black,1199,2,2398,South,Miami,39,Female
+IPH-00558,2024-03-25,iPhone 15 Pro Max,256GB,White,1299,1,1299,East,Charlotte,49,Male
+IPH-00559,2023-03-17,iPhone 13,128GB,Black,699,4,2796,East,Charlotte,57,Male
+IPH-00560,2024-10-31,iPhone 15 Pro Max,512GB,Green,1449,6,8694,South,Dallas,22,Female
+IPH-00561,2023-11-28,iPhone 14,128GB,Green,799,2,1598,South,Miami,55,Male
+IPH-00562,2024-08-22,iPhone 14 Plus,128GB,Red,899,4,3596,East,Charlotte,56,Male
+IPH-00563,2023-05-22,iPhone 13 Pro,512GB,White,1249,8,9992,South,Atlanta,40,Female
+IPH-00564,2023-07-06,iPhone 13,256GB,Red,799,5,3995,South,Dallas,63,Female
+IPH-00565,2023-03-07,iPhone 13,512GB,Purple,949,8,7592,South,Miami,50,Female
+IPH-00566,2023-11-27,iPhone 15 Plus,128GB,White,899,1,899,Central,Denver,50,Male
+IPH-00567,2023-06-15,iPhone 15,256GB,Purple,899,6,5394,East,Philadelphia,25,Male
+IPH-00568,2023-12-31,iPhone 14,128GB,White,799,6,4794,North,Boston,56,Female
+IPH-00569,2023-10-05,iPhone 13,128GB,Purple,699,2,1398,South,Miami,24,Male
+IPH-00570,2023-04-18,iPhone 16,256GB,Black,899,2,1798,Central,Austin,51,Male
+IPH-00571,2023-03-20,iPhone 15,512GB,Black,1049,7,7343,East,Washington,55,Female
+IPH-00572,2023-03-11,iPhone 14 Plus,128GB,Purple,899,4,3596,Central,Denver,31,Male
+IPH-00573,2023-11-21,iPhone 13,256GB,Black,799,6,4794,North,Boston,26,Female
+IPH-00574,2023-07-24,iPhone 15,256GB,White,899,7,6293,North,Chicago,41,Female
+IPH-00575,2025-04-30,iPhone 15 Pro Max,512GB,Red,1449,1,1449,East,Washington,65,Male
+IPH-00576,2025-01-26,iPhone 13 Pro,256GB,Black,1099,1,1099,West,Los Angeles,29,Female
+IPH-00577,2024-12-22,iPhone 15,256GB,Green,899,1,899,South,Atlanta,50,Male
+IPH-00578,2025-08-08,iPhone 16,256GB,Blue,899,3,2697,North,New York,53,Female
+IPH-00579,2025-06-12,iPhone 13,512GB,Black,949,5,4745,West,Los Angeles,41,Female
+IPH-00580,2025-08-05,iPhone 13,128GB,Black,699,8,5592,West,Los Angeles,24,Female
+IPH-00581,2024-06-17,iPhone 14,128GB,Purple,799,2,1598,South,Miami,51,Male
+IPH-00582,2023-06-19,iPhone 14 Plus,256GB,Red,999,5,4995,North,Chicago,45,Male
+IPH-00583,2024-07-29,iPhone 14 Plus,512GB,Black,1149,8,9192,West,San Francisco,62,Female
+IPH-00584,2023-04-15,iPhone 13,128GB,Blue,699,2,1398,North,Boston,48,Male
+IPH-00585,2025-07-23,iPhone 16,256GB,Green,899,7,6293,West,Los Angeles,53,Female
+IPH-00586,2023-10-28,iPhone 13,128GB,Purple,699,1,699,South,Atlanta,43,Male
+IPH-00587,2025-12-11,iPhone 14,128GB,White,799,6,4794,West,Seattle,50,Female
+IPH-00588,2023-05-03,iPhone 15 Plus,256GB,Green,999,2,1998,East,Washington,24,Female
+IPH-00589,2023-09-22,iPhone 15,128GB,Purple,799,2,1598,East,Charlotte,31,Female
+IPH-00590,2025-10-04,iPhone 14 Plus,512GB,White,1149,8,9192,East,Charlotte,55,Female
+IPH-00591,2024-11-02,iPhone 15 Pro Max,128GB,Black,1199,5,5995,South,Atlanta,60,Male
+IPH-00592,2024-06-19,iPhone 16,256GB,Black,899,4,3596,South,Atlanta,50,Male
+IPH-00593,2023-08-02,iPhone 13,128GB,Black,699,1,699,South,Miami,20,Female
+IPH-00594,2024-01-07,iPhone 15 Plus,128GB,White,899,1,899,East,Charlotte,21,Female
+IPH-00595,2025-10-25,iPhone 16,1TB,White,1299,7,9093,South,Dallas,64,Male
+IPH-00596,2025-06-17,iPhone 15 Plus,256GB,Blue,999,5,4995,West,San Francisco,26,Male
+IPH-00597,2024-06-04,iPhone 13 Pro,128GB,Black,999,3,2997,West,San Francisco,19,Female
+IPH-00598,2024-11-19,iPhone 13,128GB,Blue,699,7,4893,West,Los Angeles,24,Female
+IPH-00599,2025-03-09,iPhone 13 Pro,256GB,White,1099,4,4396,West,Seattle,45,Male
+IPH-00600,2024-06-28,iPhone 14 Pro,1TB,Blue,1599,3,4797,West,Seattle,59,Female
+IPH-00601,2025-08-12,iPhone 13 Pro,128GB,Blue,999,8,7992,East,Washington,65,Male
+IPH-00602,2024-10-19,iPhone 13,128GB,Black,699,2,1398,North,Chicago,33,Male
+IPH-00603,2024-04-23,iPhone 15 Pro Max,256GB,White,1299,8,10392,West,San Francisco,32,Female
+IPH-00604,2023-12-08,iPhone 15 Pro,128GB,Black,999,1,999,North,Boston,33,Female
+IPH-00605,2023-08-08,iPhone 15 Pro,512GB,Black,1249,6,7494,East,Philadelphia,58,Female
+IPH-00606,2025-10-31,iPhone 15 Pro Max,256GB,White,1299,5,6495,South,Dallas,41,Female
+IPH-00607,2024-01-01,iPhone 13,256GB,Purple,799,2,1598,North,Chicago,43,Male
+IPH-00608,2025-06-19,iPhone 14,256GB,Black,899,2,1798,South,Atlanta,35,Female
+IPH-00609,2023-05-31,iPhone 15 Plus,256GB,White,999,5,4995,Central,Kansas City,46,Male
+IPH-00610,2023-02-12,iPhone 14 Plus,128GB,White,899,5,4495,North,Boston,19,Male
+IPH-00611,2024-09-10,iPhone 14,256GB,Red,899,3,2697,Central,Austin,50,Male
+IPH-00612,2024-10-15,iPhone 14 Plus,128GB,White,899,3,2697,East,Charlotte,24,Female
+IPH-00613,2024-02-12,iPhone 15,256GB,Green,899,6,5394,South,Dallas,39,Male
+IPH-00614,2024-07-09,iPhone 13,512GB,Blue,949,1,949,North,Chicago,52,Female
+IPH-00615,2023-02-06,iPhone 15 Plus,256GB,Blue,999,8,7992,South,Atlanta,31,Male
+IPH-00616,2025-01-21,iPhone 16,256GB,Green,899,5,4495,South,Miami,64,Male
+IPH-00617,2024-03-11,iPhone 15,128GB,Green,799,4,3196,Central,Denver,51,Other
+IPH-00618,2023-03-23,iPhone 13,512GB,Black,949,7,6643,Central,Kansas City,53,Male
+IPH-00619,2024-04-27,iPhone 14 Pro,128GB,Black,1099,6,6594,East,Charlotte,43,Male
+IPH-00620,2023-10-03,iPhone 15 Pro Max,512GB,Green,1449,4,5796,East,Philadelphia,60,Female
+IPH-00621,2024-08-13,iPhone 15 Pro,128GB,Green,999,6,5994,East,Philadelphia,20,Female
+IPH-00622,2023-03-04,iPhone 14,256GB,Red,899,1,899,West,Seattle,21,Male
+IPH-00623,2024-01-15,iPhone 14 Pro,256GB,Purple,1199,3,3597,North,Chicago,25,Male
+IPH-00624,2025-06-19,iPhone 13,512GB,Green,949,6,5694,Central,Austin,52,Male
+IPH-00625,2023-06-15,iPhone 16,128GB,Blue,799,8,6392,West,Los Angeles,44,Female
+IPH-00626,2023-10-17,iPhone 14 Plus,128GB,White,899,5,4495,East,Washington,54,Female
+IPH-00627,2023-01-23,iPhone 15 Pro Max,512GB,White,1449,3,4347,North,Chicago,50,Male
+IPH-00628,2024-09-04,iPhone 14 Plus,512GB,Black,1149,1,1149,West,Seattle,48,Female
+IPH-00629,2023-08-07,iPhone 13 Pro,512GB,Black,1249,8,9992,South,Atlanta,61,Female
+IPH-00630,2023-01-08,iPhone 15 Pro,256GB,White,1099,4,4396,West,San Francisco,36,Male
+IPH-00631,2024-06-13,iPhone 13,256GB,Purple,799,7,5593,South,Dallas,32,Male
+IPH-00632,2024-03-24,iPhone 14 Pro,256GB,Green,1199,7,8393,East,Philadelphia,36,Female
+IPH-00633,2023-11-19,iPhone 15 Pro Max,512GB,Blue,1449,7,10143,North,Boston,45,Female
+IPH-00634,2025-02-06,iPhone 15 Pro,512GB,Purple,1249,8,9992,East,Philadelphia,27,Male
+IPH-00635,2023-11-19,iPhone 14 Plus,128GB,Red,899,6,5394,West,San Francisco,46,Female
+IPH-00636,2025-06-13,iPhone 15 Pro Max,256GB,Purple,1299,3,3897,North,Chicago,29,Male
+IPH-00637,2025-11-29,iPhone 14 Plus,512GB,Green,1149,4,4596,Central,Austin,45,Female
+IPH-00638,2024-06-28,iPhone 15 Plus,256GB,Purple,999,1,999,East,Charlotte,38,Male
+IPH-00639,2023-05-17,iPhone 14 Pro,1TB,Blue,1599,3,4797,West,Seattle,65,Other
+IPH-00640,2023-07-08,iPhone 16,512GB,Green,1049,8,8392,West,Seattle,21,Male
+IPH-00641,2024-10-14,iPhone 15,512GB,Red,1049,5,5245,Central,Denver,36,Male
+IPH-00642,2025-07-07,iPhone 14 Pro,128GB,Blue,1099,8,8792,North,Chicago,64,Female
+IPH-00643,2024-11-18,iPhone 16,256GB,Green,899,1,899,North,New York,51,Male
+IPH-00644,2023-11-29,iPhone 14,256GB,Red,899,7,6293,North,New York,34,Male
+IPH-00645,2024-12-17,iPhone 15,128GB,Red,799,8,6392,North,New York,40,Male
+IPH-00646,2025-08-04,iPhone 16,128GB,Green,799,2,1598,Central,Austin,49,Female
+IPH-00647,2025-10-26,iPhone 13 Pro,128GB,Green,999,5,4995,North,Boston,41,Male
+IPH-00648,2024-07-06,iPhone 15 Plus,256GB,Red,999,5,4995,West,San Francisco,21,Female
+IPH-00649,2023-01-18,iPhone 14,512GB,White,1049,8,8392,West,Seattle,41,Male
+IPH-00650,2023-12-03,iPhone 14 Plus,512GB,Blue,1149,8,9192,North,New York,60,Female
+IPH-00651,2025-03-09,iPhone 15,512GB,Black,1049,4,4196,East,Washington,53,Female
+IPH-00652,2025-03-02,iPhone 15 Pro,512GB,Red,1249,6,7494,East,Philadelphia,37,Male
+IPH-00653,2024-03-01,iPhone 16,256GB,Black,899,4,3596,West,Seattle,32,Male
+IPH-00654,2023-02-18,iPhone 14 Plus,512GB,Red,1149,4,4596,North,New York,40,Male
+IPH-00655,2025-01-16,iPhone 15 Pro,1TB,Black,1499,8,11992,South,Miami,31,Female
+IPH-00656,2023-01-05,iPhone 15,128GB,Black,799,4,3196,Central,Kansas City,42,Female
+IPH-00657,2024-03-14,iPhone 15 Plus,128GB,Black,899,2,1798,South,Miami,33,Male
+IPH-00658,2024-02-05,iPhone 15 Pro Max,256GB,Black,1299,5,6495,West,San Francisco,34,Female
+IPH-00659,2025-03-09,iPhone 14,256GB,Blue,899,8,7192,South,Dallas,39,Male
+IPH-00660,2025-01-06,iPhone 15 Plus,256GB,Green,999,7,6993,Central,Denver,61,Female
+IPH-00661,2025-04-27,iPhone 14,1TB,White,1299,1,1299,East,Philadelphia,37,Male
+IPH-00662,2025-05-31,iPhone 13,512GB,Green,949,1,949,South,Dallas,42,Female
+IPH-00663,2024-04-25,iPhone 15 Pro,512GB,White,1249,1,1249,West,Los Angeles,20,Male
+IPH-00664,2025-07-30,iPhone 14 Plus,256GB,White,999,3,2997,South,Miami,54,Female
+IPH-00665,2025-08-14,iPhone 16,128GB,Red,799,3,2397,West,Los Angeles,21,Female
+IPH-00666,2023-08-22,iPhone 14 Pro,512GB,Red,1349,5,6745,North,New York,61,Male
+IPH-00667,2024-01-08,iPhone 14,128GB,Red,799,6,4794,South,Miami,28,Female
+IPH-00668,2024-10-31,iPhone 14 Plus,256GB,White,999,8,7992,South,Atlanta,53,Female
+IPH-00669,2025-10-11,iPhone 16,512GB,Red,1049,7,7343,South,Dallas,45,Female
+IPH-00670,2024-04-11,iPhone 13,512GB,Blue,949,1,949,North,Boston,52,Female
+IPH-00671,2024-10-26,iPhone 15 Pro,128GB,Purple,999,1,999,South,Atlanta,47,Female
+IPH-00672,2024-08-17,iPhone 13,256GB,Purple,799,5,3995,North,Boston,29,Female
+IPH-00673,2023-02-12,iPhone 14,128GB,Black,799,3,2397,East,Washington,38,Male
+IPH-00674,2023-03-08,iPhone 14,256GB,Black,899,8,7192,West,San Francisco,21,Female
+IPH-00675,2025-02-24,iPhone 14,256GB,Red,899,6,5394,Central,Kansas City,59,Male
+IPH-00676,2025-07-01,iPhone 16,512GB,Purple,1049,8,8392,Central,Kansas City,36,Male
+IPH-00677,2024-09-12,iPhone 15 Pro Max,256GB,Black,1299,8,10392,North,Chicago,42,Male
+IPH-00678,2025-11-20,iPhone 14 Pro,512GB,White,1349,7,9443,West,Seattle,47,Male
+IPH-00679,2024-05-06,iPhone 13 Pro,512GB,Red,1249,7,8743,South,Atlanta,45,Male
+IPH-00680,2025-03-05,iPhone 13 Pro,1TB,Purple,1499,2,2998,South,Miami,64,Female
+IPH-00681,2025-05-31,iPhone 15 Plus,128GB,Black,899,2,1798,North,Boston,42,Female
+IPH-00682,2023-12-06,iPhone 15 Pro,128GB,White,999,7,6993,Central,Kansas City,45,Female
+IPH-00683,2024-11-22,iPhone 15 Pro,256GB,Blue,1099,5,5495,North,Boston,40,Female
+IPH-00684,2023-06-30,iPhone 14,128GB,Red,799,1,799,Central,Denver,25,Female
+IPH-00685,2024-04-11,iPhone 14 Pro,128GB,White,1099,1,1099,Central,Denver,55,Male
+IPH-00686,2025-10-27,iPhone 14 Plus,256GB,Red,999,3,2997,West,San Francisco,35,Male
+IPH-00687,2024-07-01,iPhone 15 Plus,512GB,Purple,1149,7,8043,South,Miami,51,Female
+IPH-00688,2025-07-05,iPhone 15 Pro,1TB,Red,1499,6,8994,North,Chicago,31,Female
+IPH-00689,2024-08-01,iPhone 14 Plus,512GB,Green,1149,5,5745,North,Boston,24,Female
+IPH-00690,2023-01-26,iPhone 15 Plus,128GB,Black,899,6,5394,South,Dallas,57,Male
+IPH-00691,2024-12-07,iPhone 13 Pro,256GB,Black,1099,6,6594,East,Charlotte,37,Female
+IPH-00692,2023-07-15,iPhone 13,128GB,Black,699,1,699,South,Miami,31,Female
+IPH-00693,2023-10-08,iPhone 14 Pro,256GB,Red,1199,6,7194,West,Seattle,56,Male
+IPH-00694,2024-04-17,iPhone 13 Pro,256GB,Blue,1099,2,2198,North,Boston,32,Female
+IPH-00695,2024-11-24,iPhone 13,256GB,Black,799,3,2397,Central,Kansas City,54,Male
+IPH-00696,2024-08-20,iPhone 15,128GB,White,799,5,3995,West,San Francisco,31,Female
+IPH-00697,2024-04-08,iPhone 15 Pro Max,256GB,Green,1299,8,10392,West,San Francisco,47,Female
+IPH-00698,2025-01-21,iPhone 14 Pro,128GB,Black,1099,1,1099,East,Charlotte,65,Male
+IPH-00699,2024-07-17,iPhone 14 Pro,256GB,Black,1199,3,3597,Central,Austin,49,Male
+IPH-00700,2025-02-12,iPhone 16,256GB,White,899,3,2697,West,San Francisco,42,Female
+IPH-00701,2025-07-16,iPhone 15,128GB,White,799,4,3196,Central,Austin,36,Male
+IPH-00702,2025-02-13,iPhone 14,512GB,Black,1049,2,2098,East,Charlotte,38,Female
+IPH-00703,2023-08-30,iPhone 15 Pro Max,256GB,White,1299,1,1299,North,Chicago,63,Female
+IPH-00704,2024-05-26,iPhone 15,128GB,Blue,799,2,1598,West,Seattle,24,Female
+IPH-00705,2024-12-04,iPhone 13 Pro,128GB,Black,999,1,999,East,Charlotte,37,Female
+IPH-00706,2025-02-25,iPhone 16,128GB,Red,799,7,5593,East,Philadelphia,43,Male
+IPH-00707,2024-09-25,iPhone 15 Pro Max,1TB,Purple,1699,4,6796,South,Dallas,65,Male
+IPH-00708,2024-12-27,iPhone 16,128GB,Green,799,5,3995,North,Boston,41,Male
+IPH-00709,2023-02-11,iPhone 15 Pro Max,256GB,Green,1299,8,10392,West,Los Angeles,37,Female
+IPH-00710,2025-02-11,iPhone 13 Pro,128GB,Green,999,6,5994,Central,Kansas City,29,Female
+IPH-00711,2024-08-01,iPhone 15,512GB,Black,1049,6,6294,East,Charlotte,44,Male
+IPH-00712,2024-02-28,iPhone 15,256GB,Blue,899,7,6293,Central,Denver,44,Female
+IPH-00713,2025-04-27,iPhone 14 Pro,256GB,Red,1199,5,5995,South,Miami,38,Female
+IPH-00714,2023-08-16,iPhone 15 Pro Max,128GB,Green,1199,3,3597,Central,Denver,33,Male
+IPH-00715,2024-12-15,iPhone 15 Pro,128GB,White,999,7,6993,North,Boston,43,Male
+IPH-00716,2023-10-16,iPhone 15,128GB,Blue,799,5,3995,East,Washington,39,Male
+IPH-00717,2025-10-13,iPhone 14 Pro,128GB,White,1099,4,4396,South,Dallas,26,Female
+IPH-00718,2023-08-18,iPhone 15 Plus,128GB,Black,899,2,1798,Central,Denver,53,Male
+IPH-00719,2024-11-23,iPhone 15 Pro Max,256GB,Black,1299,3,3897,South,Atlanta,63,Male
+IPH-00720,2025-11-03,iPhone 13,256GB,Black,799,2,1598,Central,Denver,50,Female
+IPH-00721,2025-12-21,iPhone 14 Plus,128GB,Blue,899,3,2697,North,Boston,31,Female
+IPH-00722,2024-04-18,iPhone 13,256GB,Black,799,6,4794,North,New York,21,Male
+IPH-00723,2024-09-25,iPhone 15,256GB,Red,899,2,1798,West,Los Angeles,21,Female
+IPH-00724,2024-12-15,iPhone 13,128GB,Black,699,6,4194,East,Charlotte,35,Female
+IPH-00725,2023-08-28,iPhone 13,128GB,Black,699,5,3495,North,Chicago,21,Female
+IPH-00726,2025-12-09,iPhone 14 Pro,1TB,Blue,1599,4,6396,Central,Kansas City,44,Female
+IPH-00727,2025-01-02,iPhone 15 Pro Max,128GB,Purple,1199,3,3597,South,Dallas,22,Female
+IPH-00728,2024-01-27,iPhone 14 Plus,128GB,Red,899,6,5394,West,Los Angeles,63,Female
+IPH-00729,2025-05-24,iPhone 14 Plus,128GB,White,899,5,4495,North,Chicago,25,Female
+IPH-00730,2025-10-16,iPhone 15 Plus,128GB,Black,899,8,7192,North,New York,44,Male
+IPH-00731,2025-11-21,iPhone 14,128GB,Red,799,5,3995,Central,Austin,22,Male
+IPH-00732,2025-09-15,iPhone 14,128GB,Purple,799,4,3196,South,Miami,53,Male
+IPH-00733,2024-12-10,iPhone 14 Pro,256GB,White,1199,6,7194,West,San Francisco,61,Male
+IPH-00734,2023-05-16,iPhone 14 Plus,256GB,Blue,999,2,1998,East,Charlotte,20,Female
+IPH-00735,2025-09-08,iPhone 15 Pro Max,256GB,Purple,1299,7,9093,North,Boston,39,Male
+IPH-00736,2023-10-12,iPhone 13 Pro,512GB,White,1249,7,8743,East,Philadelphia,49,Female
+IPH-00737,2023-07-18,iPhone 14 Plus,256GB,Blue,999,3,2997,East,Charlotte,50,Male
+IPH-00738,2023-11-18,iPhone 14 Pro,512GB,Red,1349,3,4047,Central,Denver,32,Female
+IPH-00739,2025-04-05,iPhone 14 Pro,1TB,White,1599,7,11193,West,Seattle,25,Male
+IPH-00740,2025-01-31,iPhone 13 Pro,512GB,Red,1249,6,7494,South,Atlanta,57,Female
+IPH-00741,2025-12-31,iPhone 15 Pro,256GB,Purple,1099,4,4396,West,San Francisco,26,Female
+IPH-00742,2023-06-21,iPhone 14 Pro,256GB,Blue,1199,4,4796,East,Washington,62,Female
+IPH-00743,2024-05-27,iPhone 14 Plus,256GB,White,999,3,2997,North,New York,43,Male
+IPH-00744,2023-07-15,iPhone 15,256GB,Black,899,2,1798,North,Boston,40,Male
+IPH-00745,2023-08-08,iPhone 15,128GB,Black,799,7,5593,North,New York,33,Male
+IPH-00746,2023-11-20,iPhone 15 Plus,256GB,Green,999,5,4995,Central,Austin,46,Male
+IPH-00747,2025-11-20,iPhone 14 Pro,512GB,Green,1349,3,4047,West,Los Angeles,52,Male
+IPH-00748,2025-06-26,iPhone 16,256GB,Purple,899,3,2697,South,Miami,60,Male
+IPH-00749,2024-01-24,iPhone 14 Plus,128GB,Green,899,7,6293,Central,Austin,59,Female
+IPH-00750,2025-08-30,iPhone 14 Pro,1TB,Blue,1599,5,7995,West,San Francisco,37,Other
+IPH-00751,2024-09-05,iPhone 15 Plus,256GB,Green,999,2,1998,Central,Austin,56,Male
+IPH-00752,2024-07-13,iPhone 15 Pro,256GB,Green,1099,1,1099,East,Washington,24,Female
+IPH-00753,2023-07-08,iPhone 13 Pro,512GB,Black,1249,5,6245,West,Seattle,56,Female
+IPH-00754,2024-06-03,iPhone 15,128GB,White,799,1,799,South,Miami,38,Female
+IPH-00755,2025-12-16,iPhone 13,256GB,White,799,6,4794,North,Chicago,29,Male
+IPH-00756,2023-01-07,iPhone 14 Pro,256GB,Red,1199,6,7194,East,Washington,37,Female
+IPH-00757,2024-11-30,iPhone 15 Plus,128GB,White,899,4,3596,West,San Francisco,31,Male
+IPH-00758,2023-01-22,iPhone 14 Plus,256GB,Blue,999,1,999,South,Atlanta,65,Male
+IPH-00759,2023-11-26,iPhone 15 Plus,1TB,Purple,1399,4,5596,South,Atlanta,65,Female
+IPH-00760,2025-12-16,iPhone 15 Pro,256GB,Green,1099,3,3297,West,San Francisco,62,Male
+IPH-00761,2024-01-16,iPhone 13 Pro,128GB,Red,999,6,5994,Central,Kansas City,41,Male
+IPH-00762,2023-03-18,iPhone 15 Pro Max,128GB,Blue,1199,8,9592,North,New York,63,Female
+IPH-00763,2025-09-15,iPhone 14 Pro,256GB,Red,1199,6,7194,West,Seattle,31,Male
+IPH-00764,2023-04-23,iPhone 13 Pro,512GB,White,1249,6,7494,North,Boston,50,Male
+IPH-00765,2025-09-30,iPhone 15 Pro Max,256GB,Purple,1299,1,1299,North,Boston,54,Female
+IPH-00766,2025-02-05,iPhone 13,256GB,Blue,799,6,4794,South,Atlanta,29,Female
+IPH-00767,2023-04-01,iPhone 14,256GB,White,899,1,899,North,New York,50,Female
+IPH-00768,2023-01-16,iPhone 16,256GB,Blue,899,4,3596,North,New York,53,Female
+IPH-00769,2025-08-31,iPhone 15 Pro Max,512GB,Blue,1449,2,2898,West,San Francisco,26,Male
+IPH-00770,2025-03-13,iPhone 14,1TB,Purple,1299,6,7794,North,Chicago,37,Female
+IPH-00771,2024-05-20,iPhone 15,256GB,Green,899,2,1798,Central,Kansas City,43,Male
+IPH-00772,2024-07-11,iPhone 15 Pro,512GB,Purple,1249,2,2498,East,Philadelphia,43,Female
+IPH-00773,2024-10-22,iPhone 14 Pro,128GB,White,1099,7,7693,Central,Denver,56,Female
+IPH-00774,2025-07-16,iPhone 13 Pro,128GB,Black,999,4,3996,East,Washington,50,Female
+IPH-00775,2024-09-27,iPhone 15,1TB,Blue,1299,4,5196,Central,Denver,64,Male
+IPH-00776,2024-07-14,iPhone 14,512GB,Blue,1049,8,8392,West,Seattle,33,Male
+IPH-00777,2024-06-01,iPhone 15,512GB,Purple,1049,7,7343,East,Charlotte,40,Male
+IPH-00778,2024-03-19,iPhone 15 Pro Max,128GB,Red,1199,8,9592,North,Chicago,63,Female
+IPH-00779,2023-05-21,iPhone 15,128GB,Black,799,6,4794,Central,Austin,47,Female
+IPH-00780,2023-08-26,iPhone 15 Pro Max,128GB,Red,1199,8,9592,Central,Kansas City,45,Male
+IPH-00781,2025-04-15,iPhone 13 Pro,128GB,Blue,999,1,999,North,New York,46,Male
+IPH-00782,2024-08-07,iPhone 14 Pro,256GB,Purple,1199,2,2398,East,Charlotte,32,Male
+IPH-00783,2025-03-07,iPhone 14,1TB,Blue,1299,6,7794,South,Miami,18,Female
+IPH-00784,2024-11-18,iPhone 15,128GB,Green,799,7,5593,Central,Denver,19,Male
+IPH-00785,2024-05-02,iPhone 14,512GB,Purple,1049,3,3147,South,Dallas,47,Male
+IPH-00786,2025-06-22,iPhone 15 Pro,512GB,Green,1249,7,8743,South,Miami,61,Male
+IPH-00787,2023-12-20,iPhone 15 Plus,128GB,Blue,899,1,899,Central,Austin,20,Male
+IPH-00788,2025-10-26,iPhone 15 Pro Max,512GB,Black,1449,8,11592,North,Chicago,33,Male
+IPH-00789,2025-11-12,iPhone 13,128GB,Green,699,7,4893,South,Dallas,19,Male
+IPH-00790,2024-09-15,iPhone 15 Pro Max,128GB,White,1199,1,1199,North,Boston,22,Male
+IPH-00791,2025-03-08,iPhone 14 Plus,512GB,Green,1149,8,9192,East,Charlotte,42,Male
+IPH-00792,2023-02-26,iPhone 13 Pro,128GB,Red,999,6,5994,West,San Francisco,41,Male
+IPH-00793,2024-11-18,iPhone 15 Pro Max,128GB,Purple,1199,8,9592,West,San Francisco,53,Female
+IPH-00794,2025-03-27,iPhone 15,256GB,Black,899,8,7192,Central,Kansas City,46,Male
+IPH-00795,2023-02-09,iPhone 15 Pro,128GB,Blue,999,5,4995,West,San Francisco,31,Female
+IPH-00796,2023-07-05,iPhone 15,128GB,Purple,799,8,6392,East,Washington,38,Female
+IPH-00797,2025-04-30,iPhone 15 Pro,128GB,White,999,8,7992,Central,Austin,33,Female
+IPH-00798,2023-11-29,iPhone 14 Pro,512GB,Black,1349,5,6745,Central,Austin,42,Male
+IPH-00799,2023-10-17,iPhone 13 Pro,128GB,Black,999,5,4995,North,Boston,42,Male
+IPH-00800,2025-04-09,iPhone 14 Plus,256GB,Black,999,5,4995,North,Chicago,34,Male
+IPH-00801,2024-10-16,iPhone 15 Plus,512GB,Red,1149,7,8043,East,Washington,31,Female
+IPH-00802,2025-08-17,iPhone 15,512GB,Black,1049,4,4196,South,Miami,54,Female
+IPH-00803,2024-11-18,iPhone 15 Plus,512GB,Red,1149,1,1149,South,Dallas,30,Male
+IPH-00804,2024-07-13,iPhone 15,128GB,White,799,3,2397,North,Boston,31,Female
+IPH-00805,2023-10-06,iPhone 15,128GB,Green,799,5,3995,South,Miami,36,Female
+IPH-00806,2023-12-04,iPhone 13 Pro,128GB,Red,999,3,2997,North,Boston,56,Male
+IPH-00807,2025-05-31,iPhone 13 Pro,256GB,White,1099,3,3297,North,Chicago,57,Female
+IPH-00808,2023-12-11,iPhone 14,128GB,Red,799,4,3196,North,New York,25,Male
+IPH-00809,2024-06-25,iPhone 15,256GB,Purple,899,1,899,West,San Francisco,41,Male
+IPH-00810,2024-12-17,iPhone 13,512GB,Green,949,5,4745,Central,Austin,61,Male
+IPH-00811,2023-12-04,iPhone 14,128GB,Purple,799,3,2397,West,San Francisco,20,Male
+IPH-00812,2025-11-28,iPhone 14 Pro,256GB,White,1199,3,3597,South,Dallas,49,Female
+IPH-00813,2025-09-08,iPhone 15,256GB,Red,899,2,1798,Central,Kansas City,29,Male
+IPH-00814,2024-06-27,iPhone 14,256GB,Green,899,1,899,North,Boston,23,Male
+IPH-00815,2024-05-06,iPhone 15 Pro Max,512GB,Red,1449,2,2898,East,Charlotte,40,Male
+IPH-00816,2023-11-04,iPhone 15 Pro,128GB,Purple,999,4,3996,Central,Austin,33,Female
+IPH-00817,2025-08-08,iPhone 15 Pro,256GB,Purple,1099,3,3297,Central,Austin,58,Other
+IPH-00818,2024-06-08,iPhone 13 Pro,128GB,Blue,999,1,999,South,Atlanta,19,Male
+IPH-00819,2025-04-25,iPhone 13,128GB,Black,699,7,4893,West,San Francisco,47,Female
+IPH-00820,2023-07-25,iPhone 13 Pro,256GB,Purple,1099,7,7693,East,Charlotte,36,Female
+IPH-00821,2025-12-04,iPhone 15 Pro,256GB,White,1099,5,5495,Central,Kansas City,23,Female
+IPH-00822,2025-04-16,iPhone 14 Plus,256GB,White,999,7,6993,South,Miami,65,Female
+IPH-00823,2024-03-26,iPhone 15,512GB,Black,1049,4,4196,Central,Kansas City,53,Male
+IPH-00824,2024-08-26,iPhone 15 Pro,256GB,Purple,1099,7,7693,South,Atlanta,50,Female
+IPH-00825,2023-05-06,iPhone 15 Plus,256GB,Blue,999,6,5994,East,Philadelphia,22,Male
+IPH-00826,2023-02-23,iPhone 15 Pro Max,128GB,Black,1199,1,1199,South,Atlanta,26,Other
+IPH-00827,2025-02-11,iPhone 15 Plus,256GB,Black,999,4,3996,East,Washington,65,Female
+IPH-00828,2025-01-18,iPhone 15 Pro,128GB,Black,999,2,1998,North,Chicago,29,Male
+IPH-00829,2024-07-21,iPhone 14 Plus,512GB,Blue,1149,3,3447,Central,Kansas City,52,Female
+IPH-00830,2023-10-28,iPhone 15 Pro,1TB,Purple,1499,8,11992,South,Dallas,60,Female
+IPH-00831,2024-11-25,iPhone 15,512GB,Green,1049,6,6294,South,Dallas,44,Male
+IPH-00832,2024-02-04,iPhone 14 Plus,512GB,Red,1149,7,8043,North,Boston,38,Female
+IPH-00833,2024-10-08,iPhone 14 Plus,128GB,Green,899,7,6293,Central,Austin,21,Male
+IPH-00834,2025-01-06,iPhone 15 Pro,512GB,Purple,1249,6,7494,Central,Kansas City,44,Male
+IPH-00835,2025-07-22,iPhone 14 Pro,256GB,Red,1199,8,9592,North,Boston,29,Male
+IPH-00836,2025-12-07,iPhone 15 Pro,128GB,Blue,999,4,3996,South,Dallas,59,Female
+IPH-00837,2024-01-07,iPhone 16,256GB,Blue,899,3,2697,East,Philadelphia,62,Other
+IPH-00838,2025-07-28,iPhone 15 Plus,256GB,White,999,6,5994,South,Atlanta,60,Female
+IPH-00839,2023-03-22,iPhone 13 Pro,512GB,Purple,1249,8,9992,East,Washington,50,Female
+IPH-00840,2024-08-25,iPhone 14 Plus,128GB,Blue,899,5,4495,North,Chicago,44,Male
+IPH-00841,2025-10-06,iPhone 14,512GB,Green,1049,2,2098,West,San Francisco,61,Female
+IPH-00842,2023-08-02,iPhone 15 Plus,512GB,White,1149,7,8043,South,Miami,26,Female
+IPH-00843,2025-02-10,iPhone 13 Pro,128GB,Red,999,4,3996,East,Washington,49,Female
+IPH-00844,2023-08-31,iPhone 14 Plus,256GB,White,999,2,1998,North,Boston,44,Female
+IPH-00845,2024-09-18,iPhone 13,128GB,White,699,4,2796,South,Dallas,65,Male
+IPH-00846,2025-07-14,iPhone 14,128GB,Purple,799,7,5593,East,Washington,44,Female
+IPH-00847,2024-03-22,iPhone 15 Plus,256GB,Red,999,1,999,West,Seattle,60,Female
+IPH-00848,2025-10-01,iPhone 15,128GB,Blue,799,3,2397,West,Seattle,37,Female
+IPH-00849,2025-10-25,iPhone 14 Pro,256GB,Purple,1199,5,5995,West,Seattle,34,Male
+IPH-00850,2023-02-08,iPhone 14,128GB,White,799,4,3196,South,Atlanta,59,Male
+IPH-00851,2025-02-09,iPhone 15 Plus,128GB,Purple,899,2,1798,East,Washington,21,Male
+IPH-00852,2025-03-18,iPhone 16,128GB,Red,799,3,2397,West,San Francisco,55,Female
+IPH-00853,2025-04-28,iPhone 13,256GB,Purple,799,3,2397,East,Charlotte,52,Male
+IPH-00854,2024-03-14,iPhone 14,256GB,Purple,899,7,6293,Central,Austin,36,Female
+IPH-00855,2024-06-07,iPhone 13 Pro,256GB,Purple,1099,4,4396,Central,Kansas City,64,Female
+IPH-00856,2023-11-22,iPhone 14 Plus,256GB,Black,999,3,2997,North,Boston,57,Female
+IPH-00857,2024-05-21,iPhone 14 Pro,128GB,Blue,1099,2,2198,East,Charlotte,29,Male
+IPH-00858,2024-01-13,iPhone 16,256GB,Green,899,1,899,North,Boston,38,Male
+IPH-00859,2025-03-28,iPhone 14 Plus,256GB,Purple,999,2,1998,North,Chicago,30,Male
+IPH-00860,2023-10-12,iPhone 13,128GB,Green,699,6,4194,Central,Denver,20,Female
+IPH-00861,2024-11-30,iPhone 13 Pro,512GB,Blue,1249,3,3747,North,Chicago,29,Male
+IPH-00862,2023-05-24,iPhone 15 Pro,256GB,Green,1099,2,2198,North,Chicago,32,Female
+IPH-00863,2024-08-27,iPhone 13,512GB,Green,949,2,1898,South,Dallas,21,Female
+IPH-00864,2023-05-02,iPhone 14 Pro,256GB,White,1199,4,4796,Central,Kansas City,62,Male
+IPH-00865,2023-08-21,iPhone 13,256GB,Green,799,3,2397,Central,Kansas City,44,Female
+IPH-00866,2024-07-03,iPhone 16,128GB,Green,799,8,6392,Central,Denver,59,Male
+IPH-00867,2024-08-11,iPhone 15 Pro Max,256GB,Purple,1299,5,6495,West,Los Angeles,49,Male
+IPH-00868,2024-03-11,iPhone 14,256GB,Black,899,1,899,West,Los Angeles,49,Female
+IPH-00869,2024-05-28,iPhone 16,128GB,Purple,799,1,799,East,Philadelphia,21,Female
+IPH-00870,2025-10-01,iPhone 15 Plus,128GB,Green,899,6,5394,Central,Kansas City,28,Male
+IPH-00871,2024-01-19,iPhone 16,128GB,Blue,799,7,5593,West,Seattle,24,Male
+IPH-00872,2025-11-13,iPhone 14 Pro,128GB,White,1099,7,7693,South,Atlanta,42,Female
+IPH-00873,2024-09-03,iPhone 16,256GB,Black,899,2,1798,West,Seattle,54,Female
+IPH-00874,2025-06-11,iPhone 14,128GB,Purple,799,3,2397,East,Philadelphia,64,Female
+IPH-00875,2023-07-15,iPhone 15 Pro,256GB,Red,1099,5,5495,East,Philadelphia,42,Male
+IPH-00876,2023-01-18,iPhone 15,512GB,White,1049,6,6294,East,Washington,28,Male
+IPH-00877,2024-05-07,iPhone 16,256GB,Blue,899,5,4495,South,Atlanta,31,Male
+IPH-00878,2023-07-16,iPhone 15 Pro,256GB,Blue,1099,3,3297,East,Charlotte,64,Male
+IPH-00879,2023-02-14,iPhone 15 Pro,256GB,White,1099,8,8792,North,New York,50,Male
+IPH-00880,2023-01-12,iPhone 14 Plus,512GB,Black,1149,8,9192,North,Chicago,57,Female
+IPH-00881,2025-01-27,iPhone 13,256GB,Black,799,8,6392,West,Los Angeles,38,Female
+IPH-00882,2023-05-30,iPhone 14 Plus,128GB,Purple,899,1,899,West,San Francisco,53,Female
+IPH-00883,2025-08-04,iPhone 14 Plus,512GB,Green,1149,6,6894,South,Dallas,22,Male
+IPH-00884,2023-11-02,iPhone 14 Pro,256GB,Green,1199,5,5995,North,Chicago,56,Male
+IPH-00885,2025-09-24,iPhone 14,512GB,Blue,1049,3,3147,Central,Austin,23,Female
+IPH-00886,2024-04-20,iPhone 14,256GB,White,899,8,7192,West,San Francisco,43,Male
+IPH-00887,2025-05-19,iPhone 14,256GB,White,899,5,4495,South,Miami,28,Male
+IPH-00888,2024-10-16,iPhone 14 Plus,256GB,Green,999,5,4995,North,Boston,54,Female
+IPH-00889,2023-04-29,iPhone 15 Pro,512GB,Green,1249,7,8743,Central,Denver,51,Female
+IPH-00890,2024-04-29,iPhone 16,128GB,White,799,8,6392,South,Miami,43,Male
+IPH-00891,2024-11-13,iPhone 14,128GB,Purple,799,4,3196,Central,Austin,60,Male
+IPH-00892,2025-08-20,iPhone 14 Pro,128GB,Purple,1099,8,8792,North,Boston,24,Male
+IPH-00893,2024-05-14,iPhone 14 Plus,128GB,White,899,8,7192,South,Atlanta,28,Female
+IPH-00894,2023-12-22,iPhone 14 Pro,256GB,Purple,1199,8,9592,Central,Kansas City,21,Male
+IPH-00895,2025-12-20,iPhone 13 Pro,512GB,Purple,1249,6,7494,North,Chicago,36,Female
+IPH-00896,2024-01-10,iPhone 14,512GB,White,1049,6,6294,East,Washington,58,Male
+IPH-00897,2025-08-05,iPhone 14 Plus,128GB,White,899,6,5394,East,Charlotte,48,Male
+IPH-00898,2024-02-03,iPhone 14,256GB,Purple,899,6,5394,North,Boston,60,Male
+IPH-00899,2023-09-26,iPhone 15,512GB,Red,1049,2,2098,South,Dallas,46,Other
+IPH-00900,2025-05-08,iPhone 15,512GB,Green,1049,1,1049,East,Philadelphia,56,Male
+IPH-00901,2025-08-20,iPhone 15,512GB,Red,1049,2,2098,West,Los Angeles,65,Female
+IPH-00902,2024-01-31,iPhone 14,512GB,Purple,1049,5,5245,South,Dallas,50,Female
+IPH-00903,2023-08-20,iPhone 15 Pro,256GB,Black,1099,2,2198,East,Washington,29,Female
+IPH-00904,2024-11-11,iPhone 14 Plus,128GB,Green,899,5,4495,North,Chicago,45,Female
+IPH-00905,2024-03-25,iPhone 13 Pro,512GB,Green,1249,3,3747,Central,Austin,37,Female
+IPH-00906,2025-09-25,iPhone 14,512GB,White,1049,3,3147,Central,Denver,54,Female
+IPH-00907,2024-10-22,iPhone 15 Pro,128GB,White,999,2,1998,North,New York,48,Female
+IPH-00908,2025-07-26,iPhone 16,128GB,Purple,799,4,3196,North,Chicago,30,Female
+IPH-00909,2025-11-17,iPhone 15 Plus,128GB,Green,899,5,4495,Central,Denver,40,Female
+IPH-00910,2025-04-20,iPhone 15 Plus,128GB,Black,899,5,4495,West,Los Angeles,48,Female
+IPH-00911,2025-07-10,iPhone 15 Plus,512GB,White,1149,4,4596,West,San Francisco,51,Female
+IPH-00912,2025-03-06,iPhone 14,256GB,White,899,1,899,South,Atlanta,54,Female
+IPH-00913,2025-11-16,iPhone 15 Pro Max,256GB,Blue,1299,5,6495,East,Philadelphia,38,Male
+IPH-00914,2024-11-26,iPhone 15 Pro Max,512GB,Green,1449,4,5796,West,Los Angeles,33,Female
+IPH-00915,2023-05-01,iPhone 14 Pro,256GB,Black,1199,3,3597,East,Washington,18,Male
+IPH-00916,2023-08-06,iPhone 13,256GB,Red,799,3,2397,West,Los Angeles,35,Female
+IPH-00917,2023-08-28,iPhone 15,512GB,Green,1049,8,8392,North,New York,25,Female
+IPH-00918,2023-09-09,iPhone 14 Plus,128GB,Purple,899,2,1798,Central,Austin,56,Female
+IPH-00919,2024-06-19,iPhone 15 Plus,128GB,Green,899,8,7192,Central,Austin,44,Female
+IPH-00920,2024-08-25,iPhone 15 Pro Max,128GB,Green,1199,1,1199,East,Charlotte,65,Female
+IPH-00921,2024-04-20,iPhone 15,128GB,White,799,2,1598,Central,Denver,24,Male
+IPH-00922,2023-10-30,iPhone 15,256GB,Green,899,1,899,South,Miami,29,Female
+IPH-00923,2024-10-16,iPhone 14 Pro,256GB,Blue,1199,3,3597,Central,Austin,65,Female
+IPH-00924,2025-02-25,iPhone 14 Pro,128GB,White,1099,1,1099,South,Atlanta,58,Male
+IPH-00925,2023-03-30,iPhone 14 Pro,128GB,Red,1099,4,4396,Central,Kansas City,37,Male
+IPH-00926,2024-03-27,iPhone 14 Pro,512GB,Purple,1349,7,9443,South,Atlanta,18,Female
+IPH-00927,2023-01-17,iPhone 14 Pro,1TB,Green,1599,3,4797,North,Chicago,51,Male
+IPH-00928,2023-11-19,iPhone 15 Pro Max,512GB,Black,1449,2,2898,East,Charlotte,50,Male
+IPH-00929,2025-06-20,iPhone 15 Pro,256GB,Purple,1099,7,7693,Central,Denver,31,Male
+IPH-00930,2025-04-05,iPhone 15 Pro Max,128GB,Red,1199,4,4796,West,Seattle,34,Female
+IPH-00931,2025-11-05,iPhone 13,256GB,Purple,799,8,6392,Central,Kansas City,20,Male
+IPH-00932,2024-08-30,iPhone 15 Plus,128GB,Green,899,1,899,East,Washington,56,Female
+IPH-00933,2024-07-10,iPhone 15 Plus,128GB,Red,899,4,3596,West,Seattle,64,Female
+IPH-00934,2025-08-16,iPhone 13 Pro,128GB,Green,999,3,2997,East,Philadelphia,64,Female
+IPH-00935,2025-02-20,iPhone 14,128GB,Green,799,1,799,South,Atlanta,47,Male
+IPH-00936,2025-07-04,iPhone 14 Plus,512GB,Red,1149,3,3447,South,Dallas,21,Male
+IPH-00937,2023-06-09,iPhone 15,128GB,Green,799,8,6392,North,Chicago,22,Male
+IPH-00938,2023-12-22,iPhone 14,128GB,Green,799,3,2397,North,Chicago,43,Female
+IPH-00939,2024-07-03,iPhone 13,1TB,Green,1199,3,3597,East,Charlotte,24,Female
+IPH-00940,2025-03-28,iPhone 15 Plus,512GB,Black,1149,5,5745,South,Dallas,29,Female
+IPH-00941,2025-10-30,iPhone 15 Plus,256GB,Red,999,6,5994,West,Seattle,20,Female
+IPH-00942,2024-07-06,iPhone 13,128GB,Green,699,5,3495,North,New York,64,Male
+IPH-00943,2024-01-10,iPhone 15,128GB,White,799,4,3196,South,Atlanta,20,Male
+IPH-00944,2024-09-19,iPhone 13,256GB,Green,799,4,3196,Central,Denver,53,Male
+IPH-00945,2023-05-01,iPhone 15 Pro,256GB,White,1099,1,1099,North,Boston,64,Female
+IPH-00946,2023-10-10,iPhone 14 Plus,512GB,White,1149,2,2298,East,Charlotte,51,Female
+IPH-00947,2025-12-13,iPhone 14,128GB,Black,799,4,3196,West,Los Angeles,20,Male
+IPH-00948,2023-09-26,iPhone 13,128GB,Red,699,8,5592,East,Charlotte,24,Male
+IPH-00949,2024-10-29,iPhone 14 Plus,256GB,Black,999,4,3996,South,Miami,19,Female
+IPH-00950,2023-04-19,iPhone 13 Pro,128GB,Black,999,3,2997,East,Charlotte,38,Male
+IPH-00951,2024-01-26,iPhone 15 Pro,128GB,Red,999,4,3996,North,New York,27,Female
+IPH-00952,2024-03-19,iPhone 15 Pro Max,512GB,Purple,1449,2,2898,East,Washington,54,Male
+IPH-00953,2024-11-29,iPhone 15 Pro,128GB,Red,999,2,1998,West,San Francisco,45,Female
+IPH-00954,2024-05-19,iPhone 14,128GB,Green,799,8,6392,South,Atlanta,59,Male
+IPH-00955,2023-04-12,iPhone 14 Pro,128GB,Blue,1099,2,2198,West,Seattle,41,Female
+IPH-00956,2025-08-17,iPhone 14,512GB,Green,1049,4,4196,West,San Francisco,65,Female
+IPH-00957,2023-12-28,iPhone 15 Pro Max,128GB,Red,1199,4,4796,Central,Austin,46,Female
+IPH-00958,2023-12-26,iPhone 15 Pro Max,256GB,Red,1299,3,3897,North,Boston,60,Male
+IPH-00959,2024-10-14,iPhone 13 Pro,1TB,Blue,1499,4,5996,West,Seattle,57,Male
+IPH-00960,2025-02-27,iPhone 14 Plus,512GB,White,1149,8,9192,East,Charlotte,53,Male
+IPH-00961,2023-07-17,iPhone 15 Pro,128GB,Purple,999,8,7992,Central,Kansas City,36,Female
+IPH-00962,2023-12-03,iPhone 13 Pro,512GB,Green,1249,5,6245,East,Charlotte,42,Female
+IPH-00963,2025-10-29,iPhone 15 Plus,512GB,White,1149,4,4596,South,Atlanta,54,Male
+IPH-00964,2023-04-12,iPhone 16,128GB,Green,799,3,2397,South,Atlanta,53,Male
+IPH-00965,2024-01-30,iPhone 15 Pro,128GB,Green,999,6,5994,North,New York,48,Other
+IPH-00966,2024-04-11,iPhone 14,128GB,White,799,8,6392,South,Miami,65,Female
+IPH-00967,2024-08-15,iPhone 14,128GB,Black,799,6,4794,North,Chicago,19,Male
+IPH-00968,2024-11-26,iPhone 14 Pro,128GB,Red,1099,4,4396,North,Boston,58,Female
+IPH-00969,2023-10-05,iPhone 14 Plus,128GB,Black,899,2,1798,Central,Austin,62,Female
+IPH-00970,2023-09-28,iPhone 14 Plus,512GB,Black,1149,3,3447,West,Los Angeles,39,Female
+IPH-00971,2023-10-23,iPhone 14,256GB,Red,899,7,6293,West,San Francisco,57,Female
+IPH-00972,2024-09-30,iPhone 14 Plus,128GB,White,899,5,4495,Central,Kansas City,58,Female
+IPH-00973,2025-04-16,iPhone 15 Plus,512GB,Blue,1149,6,6894,North,Chicago,27,Male
+IPH-00974,2025-09-18,iPhone 15 Pro,256GB,Red,1099,6,6594,West,Seattle,32,Male
+IPH-00975,2024-03-31,iPhone 14 Plus,256GB,Red,999,4,3996,South,Atlanta,48,Female
+IPH-00976,2025-11-09,iPhone 13 Pro,512GB,Blue,1249,4,4996,Central,Austin,29,Male
+IPH-00977,2024-06-21,iPhone 13,128GB,Green,699,7,4893,East,Washington,65,Female
+IPH-00978,2023-10-08,iPhone 15,256GB,Purple,899,5,4495,West,Los Angeles,53,Female
+IPH-00979,2025-09-15,iPhone 15,128GB,White,799,7,5593,Central,Kansas City,55,Female
+IPH-00980,2023-07-29,iPhone 14,512GB,Blue,1049,6,6294,North,New York,37,Male
+IPH-00981,2023-01-07,iPhone 14,256GB,Green,899,5,4495,Central,Kansas City,40,Female
+IPH-00982,2025-01-23,iPhone 14 Pro,128GB,Black,1099,3,3297,South,Miami,22,Male
+IPH-00983,2023-05-13,iPhone 14,256GB,Green,899,2,1798,West,Los Angeles,44,Male
+IPH-00984,2025-06-15,iPhone 14 Plus,128GB,White,899,7,6293,South,Miami,61,Male
+IPH-00985,2023-11-25,iPhone 15 Plus,128GB,Black,899,3,2697,West,Seattle,40,Female
+IPH-00986,2024-02-26,iPhone 16,128GB,Blue,799,1,799,South,Atlanta,65,Male
+IPH-00987,2025-10-09,iPhone 13,512GB,Green,949,1,949,North,Chicago,63,Male
+IPH-00988,2024-04-30,iPhone 16,256GB,Green,899,1,899,South,Dallas,56,Female
+IPH-00989,2024-06-06,iPhone 14 Plus,128GB,Purple,899,6,5394,East,Charlotte,27,Male
+IPH-00990,2025-06-16,iPhone 13 Pro,128GB,Purple,999,4,3996,Central,Denver,18,Male
+IPH-00991,2025-03-17,iPhone 14 Pro,512GB,Black,1349,3,4047,East,Philadelphia,43,Female
+IPH-00992,2023-07-11,iPhone 13,256GB,Red,799,5,3995,West,Seattle,63,Male
+IPH-00993,2023-05-27,iPhone 13 Pro,256GB,Green,1099,2,2198,East,Washington,21,Male
+IPH-00994,2023-03-02,iPhone 13 Pro,128GB,Purple,999,7,6993,West,Los Angeles,33,Male
+IPH-00995,2024-02-12,iPhone 14 Pro,256GB,Green,1199,2,2398,West,Los Angeles,48,Female
+IPH-00996,2023-05-21,iPhone 16,128GB,White,799,8,6392,West,Los Angeles,62,Female
+IPH-00997,2023-04-08,iPhone 15,1TB,Red,1299,5,6495,West,Los Angeles,18,Female
+IPH-00998,2025-08-23,iPhone 14 Plus,512GB,Black,1149,3,3447,Central,Kansas City,57,Female
+IPH-00999,2025-08-28,iPhone 15 Plus,128GB,Blue,899,6,5394,Central,Austin,29,Female
+IPH-01000,2023-12-02,iPhone 15 Pro Max,128GB,Black,1199,8,9592,Central,Denver,28,Female
+IPH-01001,2024-05-26,iPhone 15 Pro Max,256GB,Green,1299,2,2598,West,Los Angeles,48,Male
+IPH-01002,2025-05-11,iPhone 14 Plus,128GB,Green,899,4,3596,East,Charlotte,25,Female
+IPH-01003,2024-01-27,iPhone 15 Plus,256GB,Green,999,5,4995,West,Los Angeles,23,Other
+IPH-01004,2024-09-16,iPhone 13 Pro,128GB,Blue,999,4,3996,North,Chicago,48,Female
+IPH-01005,2025-07-23,iPhone 14,256GB,Black,899,4,3596,North,New York,61,Female
+IPH-01006,2024-01-12,iPhone 13 Pro,1TB,Red,1499,8,11992,Central,Kansas City,40,Male
+IPH-01007,2024-05-11,iPhone 15 Pro Max,512GB,Blue,1449,3,4347,South,Atlanta,32,Male
+IPH-01008,2024-08-25,iPhone 14 Plus,128GB,Green,899,1,899,Central,Austin,18,Male
+IPH-01009,2025-02-16,iPhone 13,128GB,Black,699,5,3495,North,Boston,47,Male
+IPH-01010,2024-01-19,iPhone 14 Pro,128GB,White,1099,8,8792,North,New York,47,Male
+IPH-01011,2024-01-13,iPhone 14,128GB,White,799,8,6392,East,Washington,50,Female
+IPH-01012,2023-07-11,iPhone 16,256GB,Red,899,6,5394,North,New York,62,Female
+IPH-01013,2024-09-15,iPhone 15 Plus,128GB,Purple,899,6,5394,West,Los Angeles,60,Female
+IPH-01014,2023-12-24,iPhone 13,256GB,Black,799,3,2397,Central,Kansas City,18,Other
+IPH-01015,2024-05-28,iPhone 15,512GB,Green,1049,6,6294,West,Seattle,51,Female
+IPH-01016,2025-11-07,iPhone 14 Plus,256GB,Green,999,6,5994,West,San Francisco,27,Female
+IPH-01017,2024-11-01,iPhone 15,256GB,Green,899,4,3596,East,Philadelphia,55,Male
+IPH-01018,2025-09-30,iPhone 13,256GB,Blue,799,2,1598,West,Seattle,19,Male
+IPH-01019,2023-11-14,iPhone 15,256GB,Green,899,4,3596,East,Washington,61,Male
+IPH-01020,2024-10-17,iPhone 15,256GB,Blue,899,1,899,North,Chicago,44,Male
+IPH-01021,2025-10-10,iPhone 15 Plus,256GB,Red,999,1,999,West,Los Angeles,49,Male
+IPH-01022,2024-10-25,iPhone 14,256GB,Black,899,1,899,Central,Kansas City,65,Female
+IPH-01023,2025-10-12,iPhone 14,256GB,Blue,899,3,2697,North,Chicago,18,Male
+IPH-01024,2023-11-29,iPhone 15 Pro,512GB,Blue,1249,1,1249,North,Chicago,29,Female
+IPH-01025,2024-04-04,iPhone 16,128GB,Black,799,4,3196,Central,Denver,50,Female
+IPH-01026,2024-03-05,iPhone 15 Pro,128GB,Purple,999,2,1998,East,Washington,23,Male
+IPH-01027,2025-04-23,iPhone 13,256GB,Red,799,4,3196,Central,Denver,45,Female
+IPH-01028,2024-05-02,iPhone 14 Pro,128GB,Green,1099,8,8792,Central,Denver,53,Female
+IPH-01029,2025-05-21,iPhone 14 Plus,128GB,Purple,899,3,2697,West,Seattle,56,Female
+IPH-01030,2024-08-02,iPhone 15 Pro,256GB,Black,1099,5,5495,North,New York,24,Female
+IPH-01031,2024-01-21,iPhone 16,128GB,Red,799,6,4794,East,Charlotte,49,Male
+IPH-01032,2024-08-24,iPhone 15 Plus,512GB,Green,1149,6,6894,South,Miami,28,Male
+IPH-01033,2024-02-26,iPhone 15,256GB,Green,899,2,1798,South,Atlanta,35,Male
+IPH-01034,2024-04-05,iPhone 14 Plus,128GB,Black,899,6,5394,East,Charlotte,57,Female
+IPH-01035,2023-10-04,iPhone 15 Plus,512GB,White,1149,2,2298,North,Boston,44,Female
+IPH-01036,2023-11-16,iPhone 15,512GB,Black,1049,2,2098,West,Los Angeles,26,Male
+IPH-01037,2023-02-18,iPhone 15 Plus,128GB,Red,899,7,6293,South,Atlanta,22,Female
+IPH-01038,2025-09-17,iPhone 15 Pro,256GB,Red,1099,1,1099,East,Charlotte,39,Female
+IPH-01039,2023-12-18,iPhone 15 Plus,512GB,Green,1149,5,5745,Central,Austin,65,Male
+IPH-01040,2025-12-28,iPhone 13 Pro,128GB,Black,999,5,4995,Central,Denver,24,Female
+IPH-01041,2025-01-06,iPhone 15 Pro,128GB,Purple,999,7,6993,South,Dallas,60,Male
+IPH-01042,2025-09-20,iPhone 15 Pro Max,256GB,White,1299,8,10392,South,Miami,32,Female
+IPH-01043,2025-04-02,iPhone 15,256GB,Red,899,8,7192,West,Seattle,25,Male
+IPH-01044,2024-02-22,iPhone 15 Plus,256GB,Purple,999,1,999,Central,Denver,29,Male
+IPH-01045,2024-07-09,iPhone 15 Pro Max,512GB,Red,1449,7,10143,South,Atlanta,21,Female
+IPH-01046,2023-02-10,iPhone 16,1TB,Blue,1299,1,1299,Central,Denver,54,Male
+IPH-01047,2023-09-04,iPhone 14 Plus,128GB,Blue,899,7,6293,South,Miami,24,Male
+IPH-01048,2025-09-25,iPhone 14,128GB,Purple,799,6,4794,North,New York,34,Male
+IPH-01049,2025-07-05,iPhone 15 Pro Max,256GB,Purple,1299,4,5196,Central,Austin,47,Female
+IPH-01050,2023-09-24,iPhone 15 Pro,512GB,Green,1249,2,2498,Central,Kansas City,65,Female
+IPH-01051,2024-02-02,iPhone 14 Plus,256GB,Blue,999,1,999,West,San Francisco,52,Female
+IPH-01052,2025-08-07,iPhone 16,1TB,White,1299,2,2598,East,Washington,42,Male
+IPH-01053,2025-12-30,iPhone 15 Pro Max,512GB,Black,1449,8,11592,West,Seattle,40,Male
+IPH-01054,2025-04-26,iPhone 15 Plus,128GB,Green,899,2,1798,North,Boston,22,Male
+IPH-01055,2025-09-03,iPhone 15 Plus,256GB,Purple,999,8,7992,East,Philadelphia,37,Male
+IPH-01056,2025-03-07,iPhone 15 Pro,256GB,Purple,1099,5,5495,East,Philadelphia,60,Male
+IPH-01057,2025-05-03,iPhone 14 Plus,512GB,Green,1149,1,1149,Central,Austin,21,Male
+IPH-01058,2023-11-26,iPhone 15 Pro,256GB,White,1099,5,5495,West,Los Angeles,38,Female
+IPH-01059,2024-06-09,iPhone 14 Plus,256GB,Blue,999,4,3996,South,Atlanta,52,Female
+IPH-01060,2023-09-29,iPhone 14 Plus,128GB,Green,899,4,3596,West,Seattle,34,Male
+IPH-01061,2024-01-02,iPhone 14 Plus,128GB,White,899,6,5394,Central,Denver,49,Male
+IPH-01062,2024-06-02,iPhone 13,512GB,White,949,8,7592,East,Charlotte,21,Female
+IPH-01063,2023-06-14,iPhone 16,128GB,Purple,799,3,2397,West,San Francisco,40,Male
+IPH-01064,2025-05-10,iPhone 16,128GB,Red,799,6,4794,North,Boston,50,Male
+IPH-01065,2024-11-13,iPhone 13 Pro,128GB,Green,999,1,999,East,Washington,57,Male
+IPH-01066,2024-10-21,iPhone 15,256GB,Black,899,8,7192,South,Miami,45,Male
+IPH-01067,2024-02-10,iPhone 15 Plus,256GB,Black,999,6,5994,East,Washington,57,Male
+IPH-01068,2023-11-14,iPhone 13 Pro,128GB,Black,999,5,4995,West,San Francisco,45,Female
+IPH-01069,2024-04-26,iPhone 13,256GB,Red,799,2,1598,East,Philadelphia,26,Male
+IPH-01070,2025-05-10,iPhone 14,128GB,Red,799,2,1598,South,Miami,52,Male
+IPH-01071,2025-03-23,iPhone 14 Plus,128GB,Black,899,1,899,East,Washington,58,Female
+IPH-01072,2025-07-17,iPhone 16,256GB,Black,899,3,2697,East,Philadelphia,43,Male
+IPH-01073,2025-11-18,iPhone 14,512GB,Green,1049,1,1049,East,Philadelphia,20,Male
+IPH-01074,2024-05-24,iPhone 13,128GB,Red,699,7,4893,West,Seattle,30,Male
+IPH-01075,2025-02-27,iPhone 13 Pro,128GB,Green,999,5,4995,West,Los Angeles,64,Female
+IPH-01076,2024-10-13,iPhone 15,128GB,Purple,799,6,4794,South,Miami,49,Male
+IPH-01077,2025-02-08,iPhone 15 Pro,128GB,Purple,999,7,6993,East,Philadelphia,18,Male
+IPH-01078,2025-06-17,iPhone 14 Plus,256GB,Purple,999,4,3996,North,Chicago,53,Male
+IPH-01079,2025-07-25,iPhone 14,1TB,Black,1299,1,1299,West,Los Angeles,32,Female
+IPH-01080,2024-03-07,iPhone 14,256GB,Green,899,1,899,South,Miami,48,Male
+IPH-01081,2024-02-16,iPhone 14,256GB,Blue,899,6,5394,West,Los Angeles,57,Female
+IPH-01082,2024-02-08,iPhone 14,128GB,Green,799,5,3995,West,San Francisco,55,Female
+IPH-01083,2024-08-01,iPhone 14,256GB,Purple,899,4,3596,Central,Denver,38,Male
+IPH-01084,2023-12-05,iPhone 15,128GB,Black,799,4,3196,West,Los Angeles,59,Female
+IPH-01085,2023-09-03,iPhone 16,128GB,Black,799,4,3196,Central,Kansas City,29,Male
+IPH-01086,2024-02-27,iPhone 14,256GB,Black,899,5,4495,West,Los Angeles,36,Male
+IPH-01087,2025-01-13,iPhone 14 Pro,1TB,Red,1599,8,12792,West,Los Angeles,54,Female
+IPH-01088,2024-08-13,iPhone 13 Pro,256GB,Purple,1099,8,8792,East,Washington,30,Female
+IPH-01089,2024-03-18,iPhone 15 Plus,256GB,Red,999,6,5994,East,Washington,36,Male
+IPH-01090,2025-11-21,iPhone 14 Pro,128GB,Red,1099,4,4396,West,Seattle,40,Male
+IPH-01091,2023-03-11,iPhone 13,256GB,Green,799,4,3196,Central,Kansas City,59,Male
+IPH-01092,2023-06-21,iPhone 14 Pro,128GB,Black,1099,5,5495,East,Philadelphia,42,Male
+IPH-01093,2023-04-15,iPhone 15 Plus,512GB,Red,1149,6,6894,South,Atlanta,59,Male
+IPH-01094,2023-05-13,iPhone 15 Pro,128GB,Black,999,2,1998,West,San Francisco,52,Female
+IPH-01095,2024-05-23,iPhone 14 Pro,512GB,Purple,1349,7,9443,West,Seattle,64,Male
+IPH-01096,2025-08-12,iPhone 13 Pro,512GB,Black,1249,2,2498,Central,Denver,55,Female
+IPH-01097,2023-02-23,iPhone 15,128GB,White,799,8,6392,East,Philadelphia,39,Female
+IPH-01098,2025-09-26,iPhone 13,1TB,White,1199,3,3597,Central,Austin,26,Female
+IPH-01099,2025-04-02,iPhone 15 Pro Max,256GB,Purple,1299,4,5196,West,Los Angeles,55,Other
+IPH-01100,2023-04-16,iPhone 15,256GB,White,899,7,6293,South,Miami,33,Male
+IPH-01101,2025-04-24,iPhone 15 Pro,256GB,Blue,1099,4,4396,North,Boston,28,Female
+IPH-01102,2025-06-04,iPhone 13,128GB,Red,699,6,4194,East,Washington,23,Male
+IPH-01103,2025-06-28,iPhone 15 Pro Max,128GB,White,1199,4,4796,Central,Austin,33,Male
+IPH-01104,2023-05-30,iPhone 14 Pro,128GB,Red,1099,1,1099,South,Miami,34,Female
+IPH-01105,2023-05-15,iPhone 14 Pro,128GB,Green,1099,1,1099,North,Boston,43,Male
+IPH-01106,2023-07-30,iPhone 14 Plus,128GB,Black,899,1,899,Central,Denver,26,Male
+IPH-01107,2024-07-24,iPhone 15 Plus,128GB,Red,899,1,899,West,Seattle,41,Female
+IPH-01108,2023-05-08,iPhone 14 Plus,256GB,Green,999,6,5994,North,New York,20,Male
+IPH-01109,2023-03-02,iPhone 13 Pro,256GB,Blue,1099,8,8792,East,Washington,43,Male
+IPH-01110,2025-07-14,iPhone 13 Pro,256GB,Red,1099,6,6594,North,Chicago,30,Female
+IPH-01111,2023-02-17,iPhone 15 Pro Max,1TB,Green,1699,8,13592,North,New York,35,Male
+IPH-01112,2025-11-09,iPhone 13,256GB,Blue,799,4,3196,South,Dallas,44,Male
+IPH-01113,2024-05-23,iPhone 14 Pro,128GB,Green,1099,4,4396,East,Charlotte,18,Female
+IPH-01114,2023-03-14,iPhone 14 Plus,256GB,White,999,2,1998,South,Atlanta,29,Female
+IPH-01115,2023-04-23,iPhone 16,256GB,White,899,1,899,North,New York,31,Male
+IPH-01116,2023-09-28,iPhone 15 Pro,128GB,Red,999,3,2997,South,Atlanta,31,Female
+IPH-01117,2025-04-05,iPhone 15 Pro Max,256GB,Blue,1299,2,2598,West,Los Angeles,25,Female
+IPH-01118,2025-04-27,iPhone 15 Plus,256GB,White,999,6,5994,West,San Francisco,53,Male
+IPH-01119,2023-08-07,iPhone 15 Pro Max,512GB,Red,1449,6,8694,South,Atlanta,35,Female
+IPH-01120,2023-02-17,iPhone 14 Pro,128GB,Black,1099,5,5495,East,Philadelphia,30,Male
+IPH-01121,2023-08-05,iPhone 13 Pro,256GB,Red,1099,6,6594,Central,Austin,45,Male
+IPH-01122,2024-01-14,iPhone 15 Plus,256GB,Purple,999,6,5994,East,Charlotte,18,Other
+IPH-01123,2025-05-08,iPhone 14 Plus,256GB,Green,999,4,3996,West,San Francisco,38,Other
+IPH-01124,2024-04-17,iPhone 15 Pro,256GB,Black,1099,8,8792,South,Atlanta,19,Male
+IPH-01125,2023-04-07,iPhone 14 Plus,256GB,Black,999,7,6993,West,Los Angeles,52,Male
+IPH-01126,2025-07-09,iPhone 14,256GB,Black,899,7,6293,West,Los Angeles,28,Female
+IPH-01127,2024-06-02,iPhone 15,128GB,Red,799,4,3196,North,Chicago,55,Female
+IPH-01128,2024-06-30,iPhone 14 Pro,1TB,Green,1599,1,1599,East,Philadelphia,32,Female
+IPH-01129,2023-03-28,iPhone 14,256GB,Black,899,2,1798,South,Miami,31,Female
+IPH-01130,2024-02-23,iPhone 15 Pro Max,128GB,Green,1199,4,4796,West,San Francisco,48,Female
+IPH-01131,2024-02-17,iPhone 14,256GB,Blue,899,2,1798,South,Atlanta,27,Female
+IPH-01132,2023-06-09,iPhone 14 Pro,128GB,Green,1099,3,3297,East,Washington,45,Female
+IPH-01133,2024-05-29,iPhone 15 Pro Max,128GB,Red,1199,4,4796,South,Miami,38,Male
+IPH-01134,2024-01-21,iPhone 14 Pro,512GB,Black,1349,7,9443,South,Miami,22,Female
+IPH-01135,2025-11-24,iPhone 15 Pro Max,512GB,Blue,1449,6,8694,East,Philadelphia,48,Female
+IPH-01136,2023-04-10,iPhone 13,512GB,Red,949,2,1898,North,Chicago,30,Male
+IPH-01137,2023-07-21,iPhone 14 Plus,256GB,White,999,5,4995,North,Boston,27,Female
+IPH-01138,2024-12-14,iPhone 14 Plus,512GB,Black,1149,5,5745,Central,Kansas City,57,Male
+IPH-01139,2024-12-22,iPhone 15 Pro,512GB,Purple,1249,2,2498,East,Washington,20,Male
+IPH-01140,2025-05-27,iPhone 14 Pro,512GB,Black,1349,2,2698,North,New York,40,Female
+IPH-01141,2025-06-16,iPhone 15 Pro Max,128GB,Blue,1199,4,4796,West,San Francisco,19,Female
+IPH-01142,2025-04-01,iPhone 15 Pro,128GB,Black,999,6,5994,West,Los Angeles,38,Male
+IPH-01143,2025-12-28,iPhone 15 Plus,256GB,Purple,999,3,2997,East,Washington,58,Male
+IPH-01144,2025-09-03,iPhone 15,1TB,Purple,1299,3,3897,South,Miami,42,Male
+IPH-01145,2023-05-05,iPhone 15 Pro Max,1TB,Red,1699,8,13592,West,Los Angeles,56,Male
+IPH-01146,2023-08-13,iPhone 15 Plus,128GB,Blue,899,4,3596,Central,Kansas City,62,Male
+IPH-01147,2023-03-26,iPhone 15 Plus,256GB,Black,999,2,1998,Central,Denver,51,Male
+IPH-01148,2025-07-16,iPhone 14 Plus,256GB,Red,999,7,6993,North,New York,19,Female
+IPH-01149,2024-01-19,iPhone 13 Pro,256GB,Green,1099,6,6594,North,Chicago,51,Male
+IPH-01150,2025-08-06,iPhone 15 Plus,128GB,Black,899,2,1798,South,Atlanta,31,Male
+IPH-01151,2023-10-14,iPhone 14 Plus,512GB,Blue,1149,2,2298,West,San Francisco,37,Female
+IPH-01152,2024-05-29,iPhone 14 Pro,1TB,Purple,1599,3,4797,East,Philadelphia,58,Female
+IPH-01153,2024-10-01,iPhone 14,128GB,Red,799,4,3196,East,Washington,52,Male
+IPH-01154,2023-11-08,iPhone 16,512GB,Green,1049,3,3147,East,Philadelphia,60,Male
+IPH-01155,2025-09-26,iPhone 14 Pro,256GB,Black,1199,6,7194,West,Seattle,55,Male
+IPH-01156,2024-07-01,iPhone 15 Pro,256GB,White,1099,7,7693,South,Atlanta,34,Male
+IPH-01157,2023-05-30,iPhone 13 Pro,256GB,Blue,1099,5,5495,East,Philadelphia,48,Male
+IPH-01158,2024-04-19,iPhone 13 Pro,512GB,White,1249,8,9992,South,Miami,29,Male
+IPH-01159,2023-12-09,iPhone 13 Pro,512GB,Red,1249,6,7494,South,Dallas,64,Male
+IPH-01160,2025-08-17,iPhone 14,128GB,White,799,3,2397,South,Atlanta,30,Female
+IPH-01161,2024-04-18,iPhone 15,512GB,White,1049,6,6294,South,Miami,54,Female
+IPH-01162,2025-12-05,iPhone 15 Pro Max,128GB,White,1199,2,2398,North,Boston,36,Female
+IPH-01163,2024-02-18,iPhone 15,128GB,Blue,799,6,4794,North,New York,46,Male
+IPH-01164,2025-06-10,iPhone 15 Pro,128GB,Black,999,1,999,East,Philadelphia,60,Female
+IPH-01165,2023-05-10,iPhone 13 Pro,256GB,Black,1099,1,1099,North,New York,52,Male
+IPH-01166,2023-01-20,iPhone 14,256GB,Purple,899,2,1798,South,Miami,36,Female
+IPH-01167,2023-04-16,iPhone 14 Pro,256GB,Black,1199,8,9592,Central,Denver,39,Female
+IPH-01168,2024-08-01,iPhone 15 Pro Max,256GB,Purple,1299,1,1299,South,Miami,51,Male
+IPH-01169,2023-09-12,iPhone 14,128GB,Red,799,1,799,South,Dallas,36,Female
+IPH-01170,2023-04-30,iPhone 13 Pro,256GB,Red,1099,5,5495,East,Washington,46,Male
+IPH-01171,2025-08-13,iPhone 15 Plus,256GB,Purple,999,4,3996,Central,Denver,59,Male
+IPH-01172,2025-06-09,iPhone 14 Pro,512GB,White,1349,6,8094,Central,Kansas City,58,Female
+IPH-01173,2024-02-04,iPhone 14,256GB,Black,899,6,5394,North,Boston,54,Female
+IPH-01174,2025-01-01,iPhone 14,256GB,Purple,899,4,3596,South,Dallas,65,Male
+IPH-01175,2025-10-06,iPhone 13,256GB,White,799,6,4794,North,Boston,28,Male
+IPH-01176,2025-07-26,iPhone 15 Pro,128GB,White,999,1,999,East,Philadelphia,35,Male
+IPH-01177,2023-03-10,iPhone 15 Plus,512GB,Purple,1149,8,9192,West,San Francisco,47,Other
+IPH-01178,2025-05-16,iPhone 15,128GB,Blue,799,1,799,North,Boston,30,Female
+IPH-01179,2025-12-22,iPhone 14 Pro,512GB,Black,1349,3,4047,North,Chicago,59,Male
+IPH-01180,2024-12-23,iPhone 16,512GB,Black,1049,8,8392,South,Dallas,40,Other
+IPH-01181,2024-09-28,iPhone 14 Plus,256GB,Black,999,3,2997,South,Atlanta,25,Male
+IPH-01182,2024-02-15,iPhone 13,256GB,Green,799,3,2397,East,Washington,29,Male
+IPH-01183,2025-10-04,iPhone 13,256GB,Red,799,3,2397,East,Charlotte,55,Female
+IPH-01184,2024-09-22,iPhone 16,128GB,Purple,799,6,4794,East,Charlotte,54,Female
+IPH-01185,2023-01-15,iPhone 15 Pro,512GB,Red,1249,2,2498,South,Dallas,40,Male
+IPH-01186,2025-11-27,iPhone 15 Plus,128GB,Blue,899,3,2697,South,Dallas,29,Female
+IPH-01187,2023-07-27,iPhone 16,128GB,Black,799,2,1598,North,Boston,32,Female
+IPH-01188,2025-12-23,iPhone 15,128GB,Purple,799,3,2397,South,Miami,32,Female
+IPH-01189,2025-11-02,iPhone 15,128GB,Red,799,4,3196,East,Washington,46,Male
+IPH-01190,2025-10-08,iPhone 15 Pro,512GB,Green,1249,2,2498,South,Dallas,52,Female
+IPH-01191,2023-02-17,iPhone 13,128GB,White,699,7,4893,North,Chicago,52,Female
+IPH-01192,2023-03-28,iPhone 15 Pro Max,128GB,Black,1199,1,1199,Central,Kansas City,56,Female
+IPH-01193,2024-12-26,iPhone 14 Pro,128GB,Blue,1099,7,7693,East,Charlotte,29,Female
+IPH-01194,2024-04-25,iPhone 14 Plus,128GB,Purple,899,5,4495,Central,Austin,62,Male
+IPH-01195,2023-11-19,iPhone 15 Pro,256GB,Red,1099,5,5495,West,Seattle,51,Male
+IPH-01196,2024-11-15,iPhone 15 Plus,256GB,Blue,999,3,2997,East,Washington,27,Male
+IPH-01197,2025-11-04,iPhone 14 Pro,1TB,White,1599,8,12792,South,Atlanta,46,Male
+IPH-01198,2023-01-04,iPhone 13 Pro,256GB,Red,1099,6,6594,South,Miami,19,Male
+IPH-01199,2024-03-22,iPhone 14 Plus,128GB,Red,899,5,4495,West,Seattle,38,Male
+IPH-01200,2023-10-21,iPhone 16,128GB,Black,799,7,5593,South,Atlanta,37,Female
+IPH-01201,2024-02-20,iPhone 15,128GB,Black,799,1,799,Central,Denver,25,Male
+IPH-01202,2023-04-30,iPhone 13 Pro,512GB,Black,1249,1,1249,South,Miami,32,Male
+IPH-01203,2023-07-19,iPhone 14 Pro,256GB,White,1199,3,3597,North,New York,65,Female
+IPH-01204,2023-10-20,iPhone 14 Pro,512GB,Purple,1349,8,10792,South,Dallas,45,Female
+IPH-01205,2023-08-08,iPhone 14,256GB,Green,899,1,899,West,Los Angeles,61,Male
+IPH-01206,2025-01-12,iPhone 15,128GB,Black,799,4,3196,West,San Francisco,47,Male
+IPH-01207,2024-06-20,iPhone 15 Plus,512GB,White,1149,5,5745,East,Washington,23,Male
+IPH-01208,2025-06-15,iPhone 15 Pro,256GB,White,1099,6,6594,North,Boston,46,Female
+IPH-01209,2023-11-25,iPhone 15 Pro,128GB,White,999,6,5994,North,New York,19,Male
+IPH-01210,2025-01-03,iPhone 14 Plus,256GB,Green,999,5,4995,Central,Austin,42,Male
+IPH-01211,2024-08-17,iPhone 16,256GB,Blue,899,4,3596,West,Seattle,55,Female
+IPH-01212,2025-07-20,iPhone 14 Plus,512GB,White,1149,3,3447,North,Boston,62,Male
+IPH-01213,2025-08-29,iPhone 15 Pro,256GB,White,1099,7,7693,North,New York,58,Female
+IPH-01214,2025-01-18,iPhone 14 Plus,256GB,Black,999,4,3996,East,Philadelphia,20,Female
+IPH-01215,2024-10-05,iPhone 16,128GB,Blue,799,8,6392,North,Chicago,49,Male
+IPH-01216,2024-01-22,iPhone 15,512GB,Red,1049,5,5245,South,Dallas,19,Male
+IPH-01217,2025-04-27,iPhone 14 Plus,256GB,Red,999,5,4995,East,Philadelphia,20,Male
+IPH-01218,2024-01-11,iPhone 15 Pro Max,256GB,Black,1299,1,1299,South,Atlanta,41,Male
+IPH-01219,2024-06-10,iPhone 15,128GB,Blue,799,5,3995,South,Miami,65,Female
+IPH-01220,2024-08-05,iPhone 14 Pro,256GB,Green,1199,4,4796,North,Chicago,46,Female
+IPH-01221,2023-03-29,iPhone 13 Pro,512GB,Blue,1249,2,2498,Central,Denver,48,Male
+IPH-01222,2024-11-16,iPhone 15 Pro Max,512GB,Blue,1449,4,5796,Central,Austin,35,Female
+IPH-01223,2023-12-22,iPhone 13,256GB,White,799,4,3196,North,New York,38,Female
+IPH-01224,2024-09-25,iPhone 13,128GB,Purple,699,2,1398,West,Los Angeles,49,Male
+IPH-01225,2024-11-02,iPhone 15 Pro,512GB,Red,1249,7,8743,East,Washington,64,Female
+IPH-01226,2024-10-18,iPhone 15,512GB,Blue,1049,4,4196,South,Dallas,24,Female
+IPH-01227,2024-02-07,iPhone 15 Pro,128GB,Purple,999,1,999,South,Dallas,47,Male
+IPH-01228,2023-10-24,iPhone 14 Pro,256GB,Purple,1199,2,2398,North,Chicago,19,Male
+IPH-01229,2023-11-17,iPhone 14 Pro,128GB,Red,1099,4,4396,South,Atlanta,60,Female
+IPH-01230,2025-09-24,iPhone 14,128GB,Purple,799,3,2397,East,Philadelphia,64,Female
+IPH-01231,2024-06-16,iPhone 15 Pro Max,512GB,Black,1449,6,8694,South,Miami,57,Female
+IPH-01232,2025-12-06,iPhone 14 Plus,256GB,Green,999,8,7992,East,Charlotte,20,Female
+IPH-01233,2024-07-04,iPhone 15 Pro Max,256GB,Black,1299,4,5196,South,Miami,52,Female
+IPH-01234,2024-12-19,iPhone 14 Plus,256GB,Green,999,3,2997,North,Chicago,22,Female
+IPH-01235,2024-01-19,iPhone 15 Plus,512GB,Black,1149,6,6894,South,Atlanta,35,Female
+IPH-01236,2024-08-31,iPhone 15 Pro,256GB,Purple,1099,2,2198,West,Los Angeles,42,Female
+IPH-01237,2023-12-15,iPhone 13 Pro,128GB,Red,999,5,4995,East,Philadelphia,49,Male
+IPH-01238,2024-07-30,iPhone 14 Plus,512GB,Red,1149,3,3447,West,Seattle,22,Female
+IPH-01239,2023-03-28,iPhone 15 Pro Max,128GB,Purple,1199,7,8393,West,Los Angeles,34,Female
+IPH-01240,2023-07-28,iPhone 15,128GB,Black,799,7,5593,West,San Francisco,23,Male
+IPH-01241,2024-05-22,iPhone 14 Plus,512GB,Blue,1149,6,6894,South,Miami,19,Male
+IPH-01242,2024-11-10,iPhone 15,128GB,Purple,799,6,4794,Central,Kansas City,22,Male
+IPH-01243,2023-10-24,iPhone 15,128GB,White,799,5,3995,West,Seattle,37,Female
+IPH-01244,2025-09-08,iPhone 13,256GB,Purple,799,3,2397,Central,Kansas City,52,Other
+IPH-01245,2025-05-12,iPhone 13,128GB,Black,699,6,4194,South,Miami,21,Female
+IPH-01246,2025-12-27,iPhone 14 Pro,128GB,Blue,1099,4,4396,Central,Austin,58,Male
+IPH-01247,2025-05-22,iPhone 14 Pro,128GB,Green,1099,4,4396,North,Chicago,29,Female
+IPH-01248,2025-09-19,iPhone 14,128GB,Black,799,3,2397,South,Atlanta,35,Female
+IPH-01249,2025-02-02,iPhone 14 Pro,256GB,Purple,1199,5,5995,South,Miami,20,Male
+IPH-01250,2024-04-24,iPhone 15,256GB,Blue,899,4,3596,East,Washington,23,Female
+IPH-01251,2025-03-04,iPhone 14 Pro,128GB,Red,1099,5,5495,Central,Denver,50,Female
+IPH-01252,2025-05-28,iPhone 13,256GB,Red,799,4,3196,South,Dallas,52,Male
+IPH-01253,2024-04-27,iPhone 15 Pro Max,128GB,Blue,1199,4,4796,West,San Francisco,48,Male
+IPH-01254,2023-06-19,iPhone 14 Plus,128GB,Black,899,7,6293,South,Dallas,22,Male
+IPH-01255,2024-03-25,iPhone 15,256GB,Purple,899,1,899,East,Charlotte,35,Male
+IPH-01256,2025-06-14,iPhone 15 Plus,128GB,Purple,899,1,899,East,Philadelphia,30,Male
+IPH-01257,2023-09-17,iPhone 15 Pro Max,256GB,Blue,1299,8,10392,East,Charlotte,46,Male
+IPH-01258,2024-01-18,iPhone 15 Pro,512GB,Green,1249,7,8743,Central,Kansas City,20,Female
+IPH-01259,2024-10-04,iPhone 15 Pro,512GB,Green,1249,5,6245,North,Boston,38,Male
+IPH-01260,2025-09-26,iPhone 14 Plus,128GB,White,899,3,2697,South,Miami,23,Other
+IPH-01261,2023-10-24,iPhone 15 Pro,256GB,Black,1099,2,2198,Central,Austin,51,Male
+IPH-01262,2023-03-16,iPhone 15 Pro,512GB,White,1249,8,9992,East,Philadelphia,59,Male
+IPH-01263,2025-11-19,iPhone 16,256GB,Red,899,4,3596,South,Miami,36,Male
+IPH-01264,2025-09-02,iPhone 15 Pro,256GB,Green,1099,8,8792,West,Seattle,65,Male
+IPH-01265,2023-02-05,iPhone 14 Plus,256GB,Red,999,1,999,East,Charlotte,40,Female
+IPH-01266,2024-01-27,iPhone 15,256GB,White,899,2,1798,Central,Denver,34,Male
+IPH-01267,2023-09-07,iPhone 14 Pro,128GB,Green,1099,4,4396,Central,Austin,43,Female
+IPH-01268,2024-02-01,iPhone 15,256GB,White,899,6,5394,West,Seattle,51,Male
+IPH-01269,2025-08-12,iPhone 14,128GB,Black,799,5,3995,West,Seattle,27,Male
+IPH-01270,2023-10-28,iPhone 15 Pro,1TB,Purple,1499,1,1499,Central,Austin,36,Female
+IPH-01271,2023-03-28,iPhone 16,256GB,Red,899,6,5394,Central,Denver,18,Female
+IPH-01272,2024-07-22,iPhone 13 Pro,128GB,Purple,999,7,6993,Central,Denver,55,Male
+IPH-01273,2024-07-21,iPhone 15 Pro Max,256GB,Black,1299,6,7794,Central,Kansas City,53,Male
+IPH-01274,2025-09-02,iPhone 16,256GB,Blue,899,2,1798,East,Washington,53,Male
+IPH-01275,2024-08-12,iPhone 13 Pro,128GB,Green,999,1,999,East,Philadelphia,21,Other
+IPH-01276,2025-11-26,iPhone 13,256GB,Blue,799,6,4794,South,Atlanta,42,Female
+IPH-01277,2024-07-10,iPhone 15,256GB,Red,899,1,899,East,Charlotte,65,Female
+IPH-01278,2024-10-19,iPhone 14 Pro,128GB,White,1099,2,2198,East,Washington,21,Male
+IPH-01279,2023-10-20,iPhone 16,128GB,Green,799,8,6392,West,Los Angeles,28,Female
+IPH-01280,2025-03-20,iPhone 13 Pro,256GB,Red,1099,2,2198,North,Boston,30,Male
+IPH-01281,2024-05-15,iPhone 13 Pro,128GB,Red,999,6,5994,East,Washington,29,Male
+IPH-01282,2024-07-12,iPhone 16,256GB,White,899,3,2697,South,Miami,41,Other
+IPH-01283,2023-02-13,iPhone 14 Plus,256GB,White,999,2,1998,Central,Austin,24,Female
+IPH-01284,2024-03-21,iPhone 15 Pro Max,128GB,White,1199,8,9592,East,Washington,39,Female
+IPH-01285,2023-05-18,iPhone 13,128GB,Green,699,3,2097,South,Miami,56,Male
+IPH-01286,2024-12-30,iPhone 16,256GB,White,899,1,899,West,Los Angeles,55,Female
+IPH-01287,2025-06-11,iPhone 14 Plus,512GB,Blue,1149,5,5745,South,Miami,28,Other
+IPH-01288,2025-07-08,iPhone 13 Pro,1TB,Purple,1499,7,10493,Central,Denver,36,Female
+IPH-01289,2023-08-22,iPhone 16,512GB,Red,1049,6,6294,North,Boston,31,Female
+IPH-01290,2025-07-06,iPhone 14 Plus,256GB,Purple,999,6,5994,East,Philadelphia,41,Male
+IPH-01291,2023-03-27,iPhone 13,256GB,Red,799,3,2397,South,Miami,29,Female
+IPH-01292,2023-03-10,iPhone 14 Plus,128GB,White,899,7,6293,East,Charlotte,56,Female
+IPH-01293,2024-04-27,iPhone 16,256GB,Green,899,6,5394,North,Chicago,25,Male
+IPH-01294,2025-06-02,iPhone 15,256GB,Red,899,1,899,East,Charlotte,46,Female
+IPH-01295,2025-04-16,iPhone 14 Pro,128GB,White,1099,6,6594,South,Miami,37,Female
+IPH-01296,2025-12-29,iPhone 16,512GB,White,1049,2,2098,South,Atlanta,60,Female
+IPH-01297,2024-04-18,iPhone 15 Pro Max,128GB,Red,1199,7,8393,Central,Austin,49,Female
+IPH-01298,2023-05-30,iPhone 14 Pro,128GB,White,1099,4,4396,West,San Francisco,41,Male
+IPH-01299,2023-09-30,iPhone 15 Pro Max,256GB,Purple,1299,2,2598,South,Atlanta,54,Female
+IPH-01300,2025-04-17,iPhone 15 Pro Max,256GB,Purple,1299,2,2598,South,Miami,34,Male
+IPH-01301,2025-07-08,iPhone 14,512GB,Black,1049,5,5245,North,Boston,45,Male
+IPH-01302,2023-07-31,iPhone 15 Pro,512GB,Black,1249,7,8743,Central,Austin,24,Male
+IPH-01303,2023-01-24,iPhone 14 Plus,256GB,Blue,999,4,3996,East,Charlotte,62,Female
+IPH-01304,2023-01-24,iPhone 15 Pro,128GB,Green,999,4,3996,East,Philadelphia,26,Male
+IPH-01305,2023-06-02,iPhone 13 Pro,256GB,Red,1099,6,6594,Central,Austin,18,Female
+IPH-01306,2023-10-11,iPhone 16,512GB,Blue,1049,5,5245,South,Miami,58,Male
+IPH-01307,2025-12-26,iPhone 14 Plus,128GB,White,899,3,2697,North,Chicago,30,Female
+IPH-01308,2023-10-24,iPhone 13 Pro,256GB,Green,1099,3,3297,East,Philadelphia,51,Male
+IPH-01309,2024-03-18,iPhone 14 Plus,1TB,Purple,1399,7,9793,West,Los Angeles,60,Male
+IPH-01310,2023-01-07,iPhone 15 Plus,256GB,Red,999,3,2997,South,Atlanta,43,Male
+IPH-01311,2025-09-09,iPhone 16,256GB,Green,899,4,3596,North,New York,26,Male
+IPH-01312,2024-10-21,iPhone 15,512GB,Purple,1049,8,8392,West,Seattle,44,Female
+IPH-01313,2023-07-25,iPhone 16,256GB,Blue,899,6,5394,Central,Denver,27,Female
+IPH-01314,2024-12-23,iPhone 13 Pro,256GB,Black,1099,7,7693,North,Chicago,51,Female
+IPH-01315,2025-11-18,iPhone 14,128GB,Purple,799,3,2397,West,Seattle,32,Female
+IPH-01316,2025-05-07,iPhone 13 Pro,256GB,Blue,1099,7,7693,West,San Francisco,63,Male
+IPH-01317,2023-04-24,iPhone 15 Pro Max,512GB,Purple,1449,4,5796,Central,Austin,31,Male
+IPH-01318,2025-08-21,iPhone 15 Pro Max,256GB,White,1299,6,7794,Central,Denver,18,Male
+IPH-01319,2023-11-17,iPhone 16,256GB,Purple,899,5,4495,East,Philadelphia,58,Male
+IPH-01320,2025-09-22,iPhone 15,128GB,Purple,799,3,2397,East,Philadelphia,61,Female
+IPH-01321,2023-08-18,iPhone 15 Pro,512GB,Black,1249,8,9992,Central,Austin,19,Male
+IPH-01322,2025-09-27,iPhone 13,128GB,Blue,699,3,2097,West,San Francisco,50,Male
+IPH-01323,2025-07-15,iPhone 15,128GB,Black,799,8,6392,Central,Denver,52,Male
+IPH-01324,2025-03-21,iPhone 14 Plus,256GB,Purple,999,5,4995,West,San Francisco,25,Female
+IPH-01325,2023-07-14,iPhone 15 Pro,128GB,Red,999,2,1998,North,Boston,61,Male
+IPH-01326,2024-02-08,iPhone 13 Pro,256GB,White,1099,7,7693,North,New York,27,Male
+IPH-01327,2024-12-03,iPhone 15 Pro,256GB,Green,1099,2,2198,West,Seattle,50,Female
+IPH-01328,2024-12-24,iPhone 16,256GB,Red,899,2,1798,East,Charlotte,23,Male
+IPH-01329,2025-06-08,iPhone 14 Plus,256GB,White,999,5,4995,North,New York,55,Female
+IPH-01330,2024-03-17,iPhone 14 Plus,256GB,Green,999,5,4995,South,Dallas,52,Female
+IPH-01331,2023-01-26,iPhone 15,512GB,White,1049,2,2098,North,Boston,40,Female
+IPH-01332,2025-10-16,iPhone 13,128GB,Purple,699,4,2796,South,Atlanta,57,Female
+IPH-01333,2024-11-26,iPhone 13 Pro,256GB,Black,1099,8,8792,North,New York,38,Female
+IPH-01334,2024-03-02,iPhone 15 Pro Max,256GB,Red,1299,3,3897,West,San Francisco,62,Male
+IPH-01335,2023-05-21,iPhone 16,128GB,Green,799,4,3196,West,Seattle,44,Female
+IPH-01336,2024-08-11,iPhone 15 Pro Max,128GB,Blue,1199,3,3597,South,Atlanta,18,Male
+IPH-01337,2024-11-15,iPhone 15,128GB,Purple,799,3,2397,North,New York,25,Male
+IPH-01338,2025-02-15,iPhone 15,256GB,Black,899,8,7192,South,Atlanta,30,Female
+IPH-01339,2025-02-20,iPhone 14 Plus,256GB,Blue,999,6,5994,West,Seattle,61,Male
+IPH-01340,2025-05-08,iPhone 13 Pro,128GB,Red,999,8,7992,North,Boston,39,Male
+IPH-01341,2023-03-19,iPhone 14 Pro,512GB,Green,1349,3,4047,Central,Austin,57,Male
+IPH-01342,2024-04-11,iPhone 13 Pro,128GB,Blue,999,8,7992,Central,Austin,37,Female
+IPH-01343,2024-07-31,iPhone 15 Plus,512GB,Blue,1149,4,4596,South,Dallas,23,Male
+IPH-01344,2023-09-03,iPhone 15,128GB,White,799,4,3196,North,Chicago,61,Female
+IPH-01345,2025-11-14,iPhone 13 Pro,512GB,Green,1249,2,2498,Central,Kansas City,61,Female
+IPH-01346,2024-08-11,iPhone 14 Plus,1TB,White,1399,2,2798,West,Seattle,35,Female
+IPH-01347,2023-01-23,iPhone 15 Pro,256GB,Red,1099,5,5495,Central,Denver,64,Male
+IPH-01348,2025-03-19,iPhone 15,128GB,Black,799,7,5593,West,Los Angeles,52,Male
+IPH-01349,2023-05-07,iPhone 15 Plus,512GB,White,1149,6,6894,East,Washington,60,Female
+IPH-01350,2023-11-06,iPhone 13,128GB,Blue,699,5,3495,North,New York,51,Male
+IPH-01351,2023-12-06,iPhone 14 Pro,1TB,Red,1599,2,3198,East,Washington,46,Male
+IPH-01352,2023-05-28,iPhone 15 Pro Max,256GB,Black,1299,6,7794,West,San Francisco,60,Female
+IPH-01353,2024-04-07,iPhone 16,256GB,Purple,899,1,899,North,New York,61,Male
+IPH-01354,2023-02-23,iPhone 15 Pro Max,256GB,Green,1299,6,7794,North,Boston,53,Male
+IPH-01355,2024-08-11,iPhone 14 Plus,256GB,White,999,3,2997,South,Miami,29,Female
+IPH-01356,2024-08-13,iPhone 14 Pro,256GB,Purple,1199,6,7194,Central,Denver,42,Male
+IPH-01357,2023-07-09,iPhone 15 Pro Max,256GB,Green,1299,1,1299,East,Philadelphia,45,Female
+IPH-01358,2023-08-22,iPhone 16,1TB,White,1299,3,3897,North,Boston,18,Male
+IPH-01359,2024-02-03,iPhone 14,128GB,Blue,799,5,3995,Central,Kansas City,34,Female
+IPH-01360,2023-10-28,iPhone 14 Plus,256GB,Blue,999,1,999,East,Philadelphia,35,Male
+IPH-01361,2023-07-05,iPhone 15,512GB,Black,1049,5,5245,North,Chicago,54,Female
+IPH-01362,2023-06-26,iPhone 15 Pro,128GB,Black,999,7,6993,North,Chicago,24,Male
+IPH-01363,2023-01-18,iPhone 14 Pro,512GB,Red,1349,8,10792,North,New York,61,Male
+IPH-01364,2023-01-27,iPhone 14 Plus,256GB,Green,999,5,4995,West,San Francisco,21,Male
+IPH-01365,2024-11-26,iPhone 15,256GB,Purple,899,2,1798,Central,Austin,53,Male
+IPH-01366,2024-10-23,iPhone 15 Pro Max,256GB,Green,1299,1,1299,East,Washington,51,Female
+IPH-01367,2023-02-22,iPhone 15 Plus,256GB,Red,999,6,5994,West,San Francisco,59,Male
+IPH-01368,2024-01-21,iPhone 14 Plus,128GB,Blue,899,8,7192,North,Chicago,19,Female
+IPH-01369,2025-01-26,iPhone 14,128GB,Red,799,2,1598,East,Charlotte,55,Female
+IPH-01370,2024-03-04,iPhone 13 Pro,128GB,Black,999,7,6993,North,New York,51,Female
+IPH-01371,2023-04-28,iPhone 15 Pro,256GB,Blue,1099,8,8792,South,Atlanta,24,Female
+IPH-01372,2025-12-05,iPhone 16,256GB,Green,899,2,1798,West,Los Angeles,40,Female
+IPH-01373,2025-01-10,iPhone 14 Pro,128GB,Green,1099,5,5495,South,Dallas,18,Male
+IPH-01374,2025-01-18,iPhone 15 Plus,128GB,Red,899,6,5394,South,Miami,60,Female
+IPH-01375,2025-08-24,iPhone 15,512GB,Black,1049,3,3147,South,Atlanta,61,Female
+IPH-01376,2025-08-26,iPhone 13 Pro,256GB,Black,1099,1,1099,South,Atlanta,62,Male
+IPH-01377,2023-05-24,iPhone 13 Pro,1TB,White,1499,8,11992,North,Chicago,63,Female
+IPH-01378,2025-09-16,iPhone 14 Plus,128GB,Black,899,8,7192,Central,Austin,49,Female
+IPH-01379,2024-09-17,iPhone 15 Pro Max,128GB,Blue,1199,3,3597,West,Seattle,25,Male
+IPH-01380,2025-12-29,iPhone 15,256GB,Green,899,1,899,North,Chicago,53,Female
+IPH-01381,2023-01-24,iPhone 13,512GB,Red,949,3,2847,Central,Kansas City,56,Male
+IPH-01382,2024-03-19,iPhone 15 Pro Max,128GB,Green,1199,5,5995,West,San Francisco,37,Other
+IPH-01383,2024-04-20,iPhone 13 Pro,256GB,Purple,1099,8,8792,East,Philadelphia,61,Other
+IPH-01384,2025-09-09,iPhone 15 Pro,128GB,Purple,999,4,3996,South,Atlanta,38,Male
+IPH-01385,2025-08-16,iPhone 13,256GB,Green,799,6,4794,South,Miami,56,Female
+IPH-01386,2023-12-17,iPhone 15 Plus,256GB,Purple,999,8,7992,Central,Austin,33,Female
+IPH-01387,2023-07-03,iPhone 15 Plus,256GB,Red,999,2,1998,South,Dallas,63,Male
+IPH-01388,2025-02-08,iPhone 13,512GB,Red,949,4,3796,East,Philadelphia,63,Male
+IPH-01389,2025-05-11,iPhone 14 Plus,128GB,Blue,899,1,899,West,San Francisco,63,Male
+IPH-01390,2023-12-25,iPhone 14 Plus,128GB,Purple,899,6,5394,Central,Denver,47,Male
+IPH-01391,2025-12-07,iPhone 13,128GB,Purple,699,3,2097,South,Miami,33,Male
+IPH-01392,2023-02-14,iPhone 15 Pro Max,128GB,White,1199,4,4796,East,Charlotte,40,Male
+IPH-01393,2024-04-24,iPhone 14,512GB,White,1049,7,7343,North,New York,44,Female
+IPH-01394,2023-06-09,iPhone 16,256GB,Blue,899,6,5394,Central,Austin,47,Male
+IPH-01395,2024-08-05,iPhone 14 Pro,256GB,Purple,1199,3,3597,West,San Francisco,65,Female
+IPH-01396,2024-08-02,iPhone 16,256GB,White,899,3,2697,East,Washington,30,Male
+IPH-01397,2024-12-24,iPhone 14,1TB,Green,1299,8,10392,South,Atlanta,50,Female
+IPH-01398,2024-06-29,iPhone 15 Pro Max,128GB,Purple,1199,6,7194,Central,Kansas City,34,Female
+IPH-01399,2024-07-13,iPhone 14 Pro,128GB,Blue,1099,3,3297,North,Chicago,37,Female
+IPH-01400,2025-06-28,iPhone 14,256GB,Black,899,3,2697,South,Atlanta,28,Male
+IPH-01401,2025-10-10,iPhone 16,256GB,Purple,899,2,1798,Central,Austin,48,Female
+IPH-01402,2024-02-13,iPhone 15,128GB,Green,799,6,4794,East,Philadelphia,34,Female
+IPH-01403,2023-08-20,iPhone 14 Plus,256GB,Black,999,7,6993,South,Dallas,31,Female
+IPH-01404,2024-04-24,iPhone 15,512GB,White,1049,7,7343,West,San Francisco,38,Male
+IPH-01405,2025-11-07,iPhone 14,256GB,Blue,899,1,899,West,Seattle,36,Female
+IPH-01406,2024-12-18,iPhone 14,256GB,Blue,899,3,2697,North,Boston,58,Female
+IPH-01407,2024-08-28,iPhone 15 Plus,512GB,White,1149,2,2298,East,Philadelphia,53,Female
+IPH-01408,2024-05-16,iPhone 13,256GB,Purple,799,5,3995,East,Charlotte,46,Male
+IPH-01409,2025-07-29,iPhone 14,256GB,Green,899,7,6293,North,Chicago,48,Female
+IPH-01410,2025-09-16,iPhone 15 Pro Max,512GB,Red,1449,7,10143,South,Dallas,46,Female
+IPH-01411,2023-11-14,iPhone 13,128GB,Red,699,8,5592,East,Washington,34,Male
+IPH-01412,2023-11-05,iPhone 14 Plus,512GB,Green,1149,6,6894,South,Atlanta,40,Female
+IPH-01413,2025-10-29,iPhone 15 Pro Max,256GB,White,1299,6,7794,South,Atlanta,51,Female
+IPH-01414,2025-01-19,iPhone 13,128GB,Blue,699,6,4194,Central,Denver,60,Female
+IPH-01415,2023-03-26,iPhone 14 Pro,128GB,Blue,1099,7,7693,East,Charlotte,54,Female
+IPH-01416,2025-11-23,iPhone 15,128GB,Purple,799,3,2397,South,Atlanta,39,Male
+IPH-01417,2023-01-23,iPhone 15 Plus,128GB,Purple,899,5,4495,South,Atlanta,42,Female
+IPH-01418,2023-09-24,iPhone 14 Pro,256GB,Red,1199,2,2398,West,Los Angeles,60,Female
+IPH-01419,2025-08-23,iPhone 13,128GB,Black,699,3,2097,West,Seattle,34,Male
+IPH-01420,2024-01-08,iPhone 14,256GB,Red,899,5,4495,West,Seattle,32,Female
+IPH-01421,2024-10-24,iPhone 15 Pro,256GB,Green,1099,2,2198,West,Seattle,30,Male
+IPH-01422,2025-12-02,iPhone 14 Plus,256GB,Blue,999,3,2997,West,San Francisco,50,Male
+IPH-01423,2024-09-16,iPhone 15 Plus,128GB,Red,899,5,4495,East,Washington,65,Female
+IPH-01424,2023-07-23,iPhone 15 Pro,128GB,Red,999,4,3996,Central,Austin,25,Male
+IPH-01425,2024-04-25,iPhone 14 Plus,256GB,White,999,1,999,South,Miami,34,Female
+IPH-01426,2025-08-18,iPhone 15 Pro,512GB,White,1249,3,3747,South,Atlanta,37,Female
+IPH-01427,2023-05-11,iPhone 14 Pro,128GB,Blue,1099,5,5495,North,New York,42,Female
+IPH-01428,2025-07-09,iPhone 14,256GB,Green,899,3,2697,East,Charlotte,26,Male
+IPH-01429,2023-11-16,iPhone 13,512GB,Black,949,3,2847,South,Dallas,29,Male
+IPH-01430,2023-05-20,iPhone 15 Pro,256GB,Blue,1099,7,7693,North,Boston,61,Male
+IPH-01431,2025-07-12,iPhone 15 Pro,128GB,Red,999,4,3996,Central,Denver,46,Male
+IPH-01432,2023-04-02,iPhone 13,128GB,Green,699,8,5592,South,Atlanta,40,Female
+IPH-01433,2024-08-06,iPhone 13,512GB,Blue,949,6,5694,North,Boston,63,Female
+IPH-01434,2023-03-07,iPhone 13,128GB,Blue,699,6,4194,West,Los Angeles,49,Female
+IPH-01435,2023-03-28,iPhone 14 Plus,256GB,Blue,999,2,1998,East,Philadelphia,43,Male
+IPH-01436,2024-12-19,iPhone 13 Pro,128GB,Green,999,8,7992,South,Atlanta,40,Female
+IPH-01437,2025-02-09,iPhone 15 Pro,128GB,Blue,999,8,7992,South,Miami,47,Male
+IPH-01438,2024-11-09,iPhone 15 Plus,1TB,Purple,1399,3,4197,North,Chicago,63,Male
+IPH-01439,2025-02-02,iPhone 13 Pro,1TB,Red,1499,3,4497,North,New York,37,Male
+IPH-01440,2023-02-25,iPhone 16,1TB,Red,1299,6,7794,Central,Austin,57,Female
+IPH-01441,2025-10-29,iPhone 15,256GB,Black,899,6,5394,Central,Kansas City,45,Male
+IPH-01442,2023-01-06,iPhone 13 Pro,128GB,Purple,999,6,5994,East,Washington,28,Female
+IPH-01443,2023-10-10,iPhone 13,128GB,Black,699,5,3495,West,Los Angeles,47,Female
+IPH-01444,2024-11-13,iPhone 14,128GB,White,799,1,799,South,Dallas,64,Female
+IPH-01445,2023-05-28,iPhone 13,256GB,Black,799,6,4794,East,Philadelphia,30,Male
+IPH-01446,2024-12-19,iPhone 14 Pro,128GB,Green,1099,4,4396,Central,Kansas City,51,Male
+IPH-01447,2024-02-17,iPhone 13,512GB,Blue,949,1,949,Central,Kansas City,35,Female
+IPH-01448,2023-10-12,iPhone 13 Pro,512GB,Purple,1249,6,7494,North,New York,31,Male
+IPH-01449,2024-09-24,iPhone 14 Pro,512GB,Blue,1349,2,2698,West,San Francisco,58,Female
+IPH-01450,2024-07-29,iPhone 13,256GB,Black,799,2,1598,North,Chicago,52,Male
+IPH-01451,2024-03-31,iPhone 15 Plus,512GB,Purple,1149,8,9192,East,Charlotte,61,Female
+IPH-01452,2025-12-02,iPhone 14 Plus,512GB,Purple,1149,4,4596,Central,Austin,46,Female
+IPH-01453,2024-06-07,iPhone 15 Pro Max,512GB,Purple,1449,8,11592,Central,Austin,59,Male
+IPH-01454,2023-03-02,iPhone 16,128GB,Blue,799,3,2397,Central,Austin,23,Female
+IPH-01455,2025-12-28,iPhone 14 Pro,128GB,Red,1099,4,4396,West,Seattle,44,Male
+IPH-01456,2025-02-08,iPhone 14,128GB,Green,799,7,5593,West,Los Angeles,37,Male
+IPH-01457,2024-09-02,iPhone 14 Pro,256GB,Black,1199,7,8393,South,Atlanta,52,Male
+IPH-01458,2025-04-17,iPhone 14 Plus,128GB,Purple,899,5,4495,South,Miami,26,Female
+IPH-01459,2023-10-31,iPhone 15,128GB,Blue,799,6,4794,East,Washington,63,Female
+IPH-01460,2025-03-10,iPhone 14,256GB,Red,899,6,5394,South,Atlanta,33,Male
+IPH-01461,2025-05-28,iPhone 13,256GB,Purple,799,5,3995,North,Chicago,33,Female
+IPH-01462,2023-04-02,iPhone 15 Pro Max,256GB,Red,1299,1,1299,East,Charlotte,28,Female
+IPH-01463,2024-04-08,iPhone 13,512GB,Purple,949,4,3796,Central,Austin,62,Female
+IPH-01464,2025-01-28,iPhone 15 Pro,1TB,Blue,1499,3,4497,East,Philadelphia,61,Male
+IPH-01465,2023-01-12,iPhone 16,256GB,Blue,899,8,7192,West,Seattle,46,Male
+IPH-01466,2024-12-09,iPhone 14 Plus,256GB,White,999,5,4995,Central,Denver,25,Male
+IPH-01467,2023-02-10,iPhone 15 Plus,512GB,Red,1149,7,8043,South,Dallas,24,Female
+IPH-01468,2024-08-07,iPhone 13 Pro,1TB,White,1499,1,1499,East,Washington,64,Female
+IPH-01469,2025-06-02,iPhone 15 Pro,256GB,Green,1099,8,8792,West,Los Angeles,29,Other
+IPH-01470,2023-03-26,iPhone 16,128GB,Green,799,6,4794,West,Los Angeles,49,Female
+IPH-01471,2024-09-23,iPhone 15,512GB,Black,1049,7,7343,South,Dallas,40,Female
+IPH-01472,2025-12-21,iPhone 14 Plus,128GB,Black,899,1,899,South,Atlanta,39,Male
+IPH-01473,2023-09-04,iPhone 14 Pro,256GB,Purple,1199,1,1199,South,Miami,62,Female
+IPH-01474,2025-02-05,iPhone 13 Pro,512GB,Black,1249,1,1249,West,Los Angeles,41,Female
+IPH-01475,2024-09-02,iPhone 16,256GB,Red,899,7,6293,South,Miami,32,Female
+IPH-01476,2025-10-24,iPhone 16,256GB,Green,899,8,7192,North,Boston,28,Female
+IPH-01477,2025-11-01,iPhone 14,256GB,Red,899,4,3596,South,Miami,45,Male
+IPH-01478,2024-04-04,iPhone 13 Pro,512GB,Purple,1249,1,1249,South,Miami,55,Male
+IPH-01479,2023-01-19,iPhone 16,256GB,Purple,899,4,3596,Central,Kansas City,56,Male
+IPH-01480,2023-02-18,iPhone 14,256GB,Purple,899,3,2697,East,Washington,38,Female
+IPH-01481,2025-01-16,iPhone 13 Pro,128GB,Green,999,3,2997,South,Dallas,34,Male
+IPH-01482,2025-06-24,iPhone 15,128GB,Black,799,8,6392,South,Dallas,61,Male
+IPH-01483,2023-09-05,iPhone 14,256GB,White,899,5,4495,East,Charlotte,47,Other
+IPH-01484,2024-01-13,iPhone 15 Pro Max,128GB,Blue,1199,7,8393,South,Dallas,50,Male
+IPH-01485,2024-03-19,iPhone 13 Pro,128GB,Green,999,2,1998,Central,Austin,50,Male
+IPH-01486,2025-11-23,iPhone 16,128GB,Purple,799,2,1598,South,Atlanta,51,Male
+IPH-01487,2025-01-21,iPhone 13 Pro,128GB,Purple,999,5,4995,Central,Kansas City,48,Male
+IPH-01488,2025-04-07,iPhone 15,256GB,Green,899,7,6293,South,Atlanta,60,Female
+IPH-01489,2025-01-02,iPhone 15,512GB,Blue,1049,4,4196,Central,Austin,37,Male
+IPH-01490,2023-05-05,iPhone 15 Pro Max,256GB,Red,1299,8,10392,Central,Denver,48,Male
+IPH-01491,2024-05-15,iPhone 13 Pro,256GB,White,1099,5,5495,West,Los Angeles,39,Female
+IPH-01492,2024-10-12,iPhone 13,1TB,White,1199,7,8393,South,Atlanta,61,Female
+IPH-01493,2023-11-13,iPhone 15 Pro,128GB,Black,999,4,3996,Central,Austin,64,Female
+IPH-01494,2023-09-17,iPhone 16,256GB,Black,899,7,6293,West,Los Angeles,21,Male
+IPH-01495,2025-11-05,iPhone 13 Pro,256GB,Blue,1099,5,5495,West,Seattle,32,Male
+IPH-01496,2023-05-31,iPhone 14 Plus,512GB,Purple,1149,2,2298,South,Miami,56,Female
+IPH-01497,2024-08-16,iPhone 13,256GB,White,799,8,6392,North,New York,28,Male
+IPH-01498,2025-10-11,iPhone 15 Plus,512GB,Green,1149,1,1149,North,Boston,33,Male
+IPH-01499,2023-07-14,iPhone 15 Pro,128GB,Black,999,3,2997,North,Boston,65,Female
+IPH-01500,2023-03-22,iPhone 16,128GB,Blue,799,4,3196,North,Boston,41,Female
